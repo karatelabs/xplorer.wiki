@@ -67,7 +67,9 @@ Here we are updating JSON by evaluating an expression. We change one value withi
 
 # JSON Re-Use
 
-Karate Xplorer has a short-cut to insert a variable into a payload or anywhere expressions are supported. If you enclose an expression in round-brackets, it will be converted to JSON at run-time.
+Karate Xplorer has a short-cut to insert a variable into a payload or anywhere expressions are supported. 
+* If an expression is enclosed in round-brackets, it will be converted to JSON at run-time.
+* The expression has to begin and end with round-brackets
 
 See how easy it is to re-use a variable that happens to be JSON. Look at the `Body` below set to `(booking)`.
 
