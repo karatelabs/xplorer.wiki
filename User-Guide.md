@@ -7,7 +7,9 @@ Extract the ZIP into a directory of your choice. Windows users can directly clic
 
 By default the web-app starts on port 8080. You can go to this URL to start using Karate Xplorer: [http://localhost:8080](http://localhost:8080).
 
-If the application does not start because port 8080 is in use, you can change the port by passing a number as a command-line argument. Windows users can open a `cmd` window, change directory to `karate-xplorer` and do this to use port 9000: `start 9000`. Mac users can do this: `./start 9000`.
+If the application does not start because port 8080 is in use, you can change the port by passing a number as a command-line argument. Windows users can open a `cmd` window, change directory to `karate-xplorer` and do this to use port 9000: `start 9000`.
+
+Mac users can do this: `./start 9000`.
 
 # Basics
 Karate Xplorer makes calling HTTP APIs fun and easy, and you can chain multiple calls to tell a story.
@@ -70,7 +72,7 @@ Here we are updating JSON by evaluating an expression. We change one value withi
 
 Karate Xplorer has a short-cut to insert a variable into a payload or anywhere expressions are supported. If you enclose an expression in round-brackets, it will be converted to JSON at run-time.
 
-See how easy it is to re-use a variable that happens to be JSON.
+See how easy it is to re-use a variable that happens to be JSON. Look at the `Body` below set to `(booking)`.
 
 <img width="570" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/2b2a2d0c-b0e3-49d7-94bf-f8220ae5485b">
 
