@@ -39,20 +39,17 @@ For example, here we use a value from the previous response as a path parameter.
 
 Placeholder substitution is supported for all the following:
 
-* URL
-* Path
-* Body
-* Headers
-* Params
+URL | Path | Body | Headers | Params
 
 Examples of how you can dynamically set headers are shown below:
 
 <img width="581" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/d73cc7b4-2735-4246-8ca7-dc9be73d003b">
 
-Header manipulation is essential for getting past many authorization schemes. Here below is how to shape query parameters:
+Header manipulation is essential for getting past many authorization schemes.
+
+Here below are examples of how to shape query parameters:
 
 <img width="594" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/6e840c1e-e59f-4fbe-a60b-f089e133aba5">
-
 
 # Advanced Scripting
 
