@@ -29,7 +29,7 @@ Click on `Run` (to run all requests) or the ⏯️ play button to step through t
 
 # Chaining
 
-Chaining can be done by directly referring the previous response. This can be done using expressions in this form: `${response.body.someName}`.
+Chaining can be done by directly referring to specific parts of the previous response. This can be done using expressions in this form: `${response.body.someName}`.
 
 For example, here we use a value from the previous response as a path parameter. The placeholder-substitution system uses the "dollar" and "curly braces" convention, for example: `${foo}`
 
