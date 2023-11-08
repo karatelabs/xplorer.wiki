@@ -79,7 +79,7 @@ See how easy it is to re-use a variable that happens to be JSON. Look at the `Bo
 
 # Embedded Expressions
 
-Coming Soon, support for Karate-style JSON injection by variable substitution - for e.g. `{ foo: '#(bar)' }`
+Coming Soon, support for Karate-style [JSON templating](https://github.com/karatelabs/karate#embedded-expressions) via variable substitution - for e.g. `{ foo: '#(bar)' }`
 
 # Global Variables
 
