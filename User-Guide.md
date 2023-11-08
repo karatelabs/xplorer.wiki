@@ -21,13 +21,13 @@ One of the highlights is how you can view JSON in a human-friendly view. You can
 
 If you go to `Load / Save` you can click on some built-in samples.
 
-## Simple Requests
+# Simple Requests
 
 Click on `Run` (to run all requests) or the ⏯️ play button to step through the calls one at a time. You can set the URL, Path and HTTP Method. The body can edited as plain-text, and there is syntax support for JSON.
 
 <img width="602" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/73b2bbf7-a16e-4812-93f7-0d27a8d1b872">
 
-## Chaining
+# Chaining
 
 Chaining can be done by directly referring the previous response. This can be done using expressions in this form: `${response.body.someName}`.
 
@@ -35,7 +35,7 @@ For example, here we use a value from the previous response as a path parameter.
 
 <img width="586" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/faae1d95-ce24-4955-955a-11c0a43374b1">
 
-## Placeholders
+# Placeholders
 
 Placeholder substitution is supported for all the following:
 
@@ -54,7 +54,7 @@ Header manipulation is essential for getting past many authorization schemes. He
 <img width="594" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/6e840c1e-e59f-4fbe-a60b-f089e133aba5">
 
 
-## Advanced Scripting
+# Advanced Scripting
 
 You can "save" data that persists for the whole sequence. This is commonly needed to perform CRUD via REST-ful HTTP calls.
 
@@ -62,13 +62,13 @@ For example you can use the `After` section to evaluate expressions. These are s
 
 <img width="575" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/cba81de7-a602-4ee5-8e1c-2e46887437ef">
 
-## JSON Manipulation
+# JSON Manipulation
 
 Here we are updating JSON by evaluating an expression. We change one value within the `booking` payload in the `Before` section.
 
 <img width="576" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/b9b70301-e2c8-4c45-8ead-c50c1cb3a223">
 
-## JSON Re-Use
+# JSON Re-Use
 
 Karate Xplorer has a short-cut to insert a variable into a payload or anywhere expressions are supported. If you enclose an expression in round-brackets, it will be converted to JSON at run-time.
 
@@ -76,4 +76,20 @@ See how easy it is to re-use a variable that happens to be JSON. Look at the `Bo
 
 <img width="570" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/2b2a2d0c-b0e3-49d7-94bf-f8220ae5485b">
 
+# Global Variables
 
+You can add multiple variables that will be initialized at the start of a run. The `configUrl` is a "special" variable that will be used as a "default" is no URL is provided for each call in a sequence. You can mix and match for convenience. For example you can change the URL for one single request, experiment with it and then change it back or clear it.
+
+<img width="851" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/7bfcdbb5-8e34-4375-b6ca-4df42ec4e3e1">
+ 
+# Environment Switching
+
+Coming Soon
+
+# Saving Files
+
+Coming Soon
+
+# Importing
+
+Coming Soon
