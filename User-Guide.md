@@ -1,3 +1,11 @@
+Karate **Xplorer** makes calling HTTP APIs fun and easy, and you can chain multiple calls to tell a story.
+
+One of the highlights is how you can view JSON in a human-friendly fashion. You can switch to the raw-text view if you want, but with syntax-coloring.
+
+Both `Request` and `Response` are shown side by side for convenience. You can annotate your API calls for even better readability.
+
+<img width="1024" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/fbe68282-2af1-4a9e-8eea-aae0c5212736">
+
 # Installing
 Download the ZIP file corresponding to your OS from here: [v0.1.0-SNAPSHOT](https://github.com/karatelabs/karate-xplorer-public/releases/tag/v0.1.0-SNAPSHOT).
 
@@ -11,15 +19,7 @@ If the application does not start because port 8080 is in use, you can change th
 
 Mac users can do this: `./start 9000`.
 
-# Basics
-Karate Xplorer makes calling HTTP APIs fun and easy, and you can chain multiple calls to tell a story.
-
-One of the highlights is how you can view JSON in a human-friendly view. You can switch to the "raw" JSON view if you want, with syntax-coloring. Both the request and response are shown in context. You can annotate your API calls for even better readability.
-
-<img width="1024" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/fbe68282-2af1-4a9e-8eea-aae0c5212736">
-
-
-If you go to `Load / Save` you can click on some built-in samples.
+Click on `Load / Save` on the top menu-bar to experience built-in samples that show you the power of Karate Xplorer. 
 
 # Simple Requests
 
