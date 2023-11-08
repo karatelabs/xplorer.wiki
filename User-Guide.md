@@ -71,6 +71,8 @@ Karate Xplorer has a short-cut to insert a variable into a payload or anywhere e
 * If an expression is enclosed in round-brackets, it will be converted to JSON at run-time.
 * The expression has to begin and end with round-brackets
 
+This is most commonly used to set the `Request`:`Body`.
+
 See how easy it is to re-use a variable that happens to be JSON. Look at the `Body` below set to `(booking)`.
 
 <img width="570" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/2b2a2d0c-b0e3-49d7-94bf-f8220ae5485b">
