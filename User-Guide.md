@@ -78,7 +78,7 @@ See how easy it is to re-use a variable that happens to be JSON. Look at the `Bo
 
 # Global Variables
 
-You can add multiple variables that will be initialized at the start of a run. The `configUrl` is a "special" variable that will be used as a "default" is no URL is provided for each call in a sequence. You can mix and match for convenience. For example you can change the URL for one single request, experiment with it and then change it back or clear it.
+You can add multiple variables that will be initialized at the start of a run. The `configUrl` is a "special" variable that will be used as a "default" if no URL is provided for an individual call. You can mix and match for convenience. For example you can change the URL for one single request, experiment with it and then change it back or clear it.
 
 <img width="851" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/7bfcdbb5-8e34-4375-b6ca-4df42ec4e3e1">
  
