@@ -76,6 +76,10 @@ See how easy it is to re-use a variable that happens to be JSON. Look at the `Bo
 
 <img width="570" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/2b2a2d0c-b0e3-49d7-94bf-f8220ae5485b">
 
+# Embedded Expressions
+
+Coming Soon
+
 # Global Variables
 
 You can add multiple variables that will be initialized at the start of a run. The `configUrl` is a "special" variable that will be used as a "default" if no URL is provided for an individual call. You can mix and match for convenience. For example you can change the URL for one single request, experiment with it and then change it back (or have it empty).
@@ -90,6 +94,10 @@ Coming Soon
 
 Coming Soon
 
-# Importing
+# Import
+
+Coming Soon
+
+# Export
 
 Coming Soon
