@@ -2,9 +2,9 @@ Karate **Xplorer** makes calling HTTP APIs fun and easy, and you can chain multi
 
 One of the highlights is how you can view JSON in a human-friendly fashion. You can switch to the raw-text view if you want, and with syntax-coloring.
 
-Both `Request` and `Response` are shown side by side for convenience. You can add user-friendly labels to each API call for even better readability. Karate Xplorer is a great way to show-off what your APIs can do to business users.
+Both `Request` and `Response` are shown side by side for convenience. You can add user-friendly labels to each API call for even better readability. Karate Xplorer is a great way to show-off what your APIs can do to business users. Scripting support allows you to scale from simple hard-coded requests to dynamic URLs, headers and payloads.
 
-The application runs locally so all your data is secure, you can test APIs that run on `localhost` or within your network, and you won't run into [CORS](https://stackoverflow.com/a/10892392/143475) issues.
+The application runs locally so all your data is secure, you can test APIs that run on `localhost` or within your network, and you won't be blocked by [CORS restrictions](https://stackoverflow.com/a/10892392/143475).
 
 <img width="1024" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/fbe68282-2af1-4a9e-8eea-aae0c5212736">
 
