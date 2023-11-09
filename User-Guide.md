@@ -4,6 +4,8 @@ One of the highlights is how you can view JSON in a human-friendly fashion. You 
 
 Both `Request` and `Response` are shown side by side for convenience. You can add user-friendly labels to each API call for even better readability. Karate Xplorer is a great way to show-off what your APIs can do to business users.
 
+The application runs locally so all your data is secure, you can test APIs that run on `localhost` or within your network, and you won't run into [CORS](https://stackoverflow.com/a/10892392/143475) issues.
+
 <img width="1024" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/fbe68282-2af1-4a9e-8eea-aae0c5212736">
 
 # Installing
