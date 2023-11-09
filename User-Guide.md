@@ -1,4 +1,4 @@
-Karate **Xplorer** makes calling HTTP APIs fun and easy, and you can chain multiple calls to tell a story.
+Karate **Xplorer** makes calling HTTP APIs easy and fun - and you can chain multiple calls to tell a story.
 
 One of the highlights is how you can view JSON in a human-friendly fashion. You can switch to the raw-text view if you want, and with syntax-coloring.
 
