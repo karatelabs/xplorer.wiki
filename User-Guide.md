@@ -1,6 +1,6 @@
 Karate **Xplorer** makes calling HTTP APIs easy and fun - and you can chain multiple calls to tell a story.
 
-One of the highlights is how you can view JSON in a human-friendly fashion. You can switch to the raw-text view if you want, and with syntax-coloring.
+One of the highlights is how you can view JSON in a human-friendly fashion. You can also view payloads as raw-text, with syntax-coloring.
 
 Both `Request` and `Response` are shown side by side for convenience. You can add user-friendly labels to each API call for even better readability. Karate Xplorer is a great way to show-off what your APIs can do to business users. Scripting support allows you to scale from simple hard-coded requests to dynamic URLs, headers and payloads.
 
