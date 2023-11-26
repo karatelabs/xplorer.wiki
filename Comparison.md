@@ -1,15 +1,19 @@
-| Capability | Karate Xplorer | Comment |
-| ---------- | -------------- | ------- |
+If you would like to comment or add more to this list, please use the [issue tracker](https://github.com/karatelabs/karate-xplorer-public/issues).
+
+| Capability | Implemented | Comment |
+| ---------- | ----------- | ------- |
 | API Chaining | :white_check_mark: | Any number of APIs can be called in a "sequence". Unlike other tools, you can view the whole sequence on one page. You can save variables and chain response data into the next request. Header manipulation (e.g. for auth) can be done using JS functions |
 | Local Install | :white_check_mark: | You install and run the application locally. No data needs to be saved in the cloud or outside your firewall. A local install is needed to be able to test APIs running on `localhost` or within your private network. |
 | Simple Install | :white_check_mark: | Karate Xplorer is packaged as a ZIP install to make it easy for adding to any machine and it is cross-platform (Windows, Mac, Linux). You don't need Visual Studio Code and business-users who are not comfortable with an IDE can easily use it |
+| Native Installer | | We are starting out with a ZIP install. Based on feedback, this is actually simpler for most teams, as you don't need admin rights. The downside is that you need to open a web-browser after you start the executable. If you want an MSI file (Windows) or DMG (Mac) let us know |
 | Import cURL | :white_check_mark: | This means you can import data from any application that exports cURL, for example Postman, your web-browser developer tools, etc |
-| Export cURL | :white_check_mark: | You may want to share API call data to developers and for other tools |
-| Export to Karate Test | :white_check_mark: | Once you need assertions and running in parallel and CI / CD, you have to option to export your sequence to be used in Karate open-source / IDEs |
+| Export cURL | | You may want to share API call data to developers and for other tools |
 | Environment Switching | :white_check_mark: | You will be able to define variables that are different for different environments, for e.g. "staging", "e2e" etc. This is useful to manage URLs and secrets |
 | View all Environments | :white_check_mark: | If you have multiple environments, you will be able to see all environments in one grid view. This is very convenient for eyeballing the differences between your environments in one-shot |
-| Testing | :x: | Karate Xplorer is focused on exploring and visualizing API flows. Mixing testing into a tool un-necessarily complicates the user experience and results in hard to maintain flows. Karate (open-source) is designed for powerful assertions, schema validation, adding complex logic using JavaScript, tests as version-controlled code, running tests via the CLI, running tests in parallel and CI / CD. The user personas are typically different for [exploring APIs vs Testing APIs](https://www.linkedin.com/feed/update/urn:li:activity:7124698134567428096/) and require very different tool focus. You can move from Xplorer to Karate by exporting tests when needed. |
-| Before and After Scripts | :white_check_mark: | You can run JS expressions before and after each HTTP call. This is useful to save variables and data needed for subsequent calls |
+| Testing | | You will be able to write simple and complex assertions powered by Karate's powerful [`match`]() operator. While Karate Xplorer is focused on exploring and visualizing API flows, it is a great starting point to learn test-automation. You will be also able to export an Xplorer flow into a working Karate test |
+| Assertion Builder | | A no-code option to build assertions from a real response |
+| Export Karate Test | | Once you need assertions and running in parallel and CI / CD, you have to option to export your sequence to be used in Karate open-source / IDEs |
+| Before / After Scripts | :white_check_mark: | You can run JS expressions before and after each HTTP call. This is useful to save variables and data needed for subsequent calls |
 | Team Collaboration | :white_check_mark: | Each sequence or API "flow" is saved to the file-system. You will be able to save the folder structure in Git or any backup system of your choice. The data is plain-text and Git can be used to collaborate and share API calling data with a wide, distributed team. While you may not have the best "diff" experience because of the JSON format, this is sufficient for team collaboration. |
 | Business Friendly | :white_check_mark: | Karate Xplorer shows JSON responses in a human-friendly format (unique to Xplorer) that is ideal for demoing API calls to non-technical stakeholders. API product owners will be able to demo APIs to the business or end-users and customers. You also have the option to view the "raw" JSON |
 | Request and Response side-by-side | :white_check_mark: | Other tools show you only the response-body and response-headers, but it is important to see the actual request made also. Karate Xplorer is designed to show you both, side-by-side. This also has the benefit of serving as API documentation |
@@ -17,10 +21,12 @@
 | Label API calls | :white_check_mark: | Each call in a sequence can be given a friendly name that is clearly visible in the UI. This is very useful for helping others in your team understand the business context of your API sequence |
 | Re-use Payloads | :white_check_mark: | You can save JSON as a variable and re-use it in subsequent calls |
 | Modify JSON | :white_check_mark: | At any time you can mutate a JSON using JS to make it ready for subsequent calls and create complex and dynamic sequences that way |
-| Custom Doc / Visualization | :white_check_mark: | For some complex APIs it makes sense to re-format the JSON into a user-friendly view, for example by removing un-necessary data and formatting the core data into an HTML table. This is a great way to add rich documentation to the API sequence. This documentation is dynamic and can refer to variables or requests and responses |
-| Export HTML | :white_check_mark: | You will be able to export a sequence execution as plain HTML. The entire runtime of the session including your custom documentation, requests and responses can be saved and shared with project stakeholders |
-| Docker Option | :white_check_mark: | (planned) Enterprise users have the option of running Karate Xplorer as a shared Docker instance. This gives you the best of both worlds, you don't need to install on multiple machines, but still get the benefit of being able to test APIs within your firewall or private network |
-| Embed in Developer Portal | :white_check_mark: | (planned) If you run Karate Xplorer as a self-hosted Docker instance, you will be able to publish API call information to your developer portal (e.g. Backstage) |
+| Custom Doc / Visualization | | For some complex APIs it makes sense to re-format the JSON into a user-friendly view, for example by removing un-necessary data and formatting the core data into an HTML table. This is a great way to add rich documentation to the API sequence. This documentation is dynamic and can refer to variables or requests and responses |
+| Export HTML | | You will be able to export a sequence execution as plain HTML. The entire runtime of the session including your custom documentation, requests and responses can be saved and shared with project stakeholders |
+| Docker Option | | (planned) Enterprise users have the option of running Karate Xplorer as a shared Docker instance. This gives you the best of both worlds, you don't need to install on multiple machines, but still get the benefit of being able to test APIs within your firewall or private network |
+| Embed in Developer Portal | | (planned) If you run Karate Xplorer as a self-hosted Docker instance, you will be able to publish API call information to your developer portal (e.g. Backstage) |
+| Mock Builder | | No-Code interface to build a mock using a real request and response, or to create a fake response from scratch |
+| API Designer | | Combination of mocks and documentation to prototype APIs in minutes and create documentation and tests at the same time |
 
 
 
