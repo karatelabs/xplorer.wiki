@@ -9,6 +9,10 @@
 | Native Installer | | We are starting out with a ZIP install. Based on feedback, this is actually simpler for most teams, as you don't need admin rights. The downside is that you need to open a web-browser after you start the executable. If you want an MSI file (Windows) or DMG (Mac) [let us know](https://github.com/karatelabs/karate-xplorer-public/issues). |
 | Import cURL | :white_check_mark: | This means you can import data from any application that exports cURL, for example Postman, your web-browser developer tools, etc |
 | Export cURL | | You may want to share API call data to developers and for other tools |
+| Import Postman Collections | | |
+| Import HAR files | | |
+| Import Swagger specs | | |
+| Import OpenAPI specs | | |
 | Environment Switching | :white_check_mark: | You will be able to define variables that are different for different environments, for e.g. "staging", "e2e" etc. This is useful to manage URLs and secrets |
 | View all Environments | :white_check_mark: | If you have multiple environments, you will be able to see all environments in one grid view. This is very convenient for eyeballing the differences between your environments in one-shot |
 | Mask Secrets | | Any variables marked as "secret" should be masked in the UI and even in the HTTP requests and responses shown on screen or rendered in any report or log |
@@ -19,7 +23,7 @@
 | Team Collaboration | :white_check_mark: | Each sequence or API "flow" is saved to the file-system. You will be able to save the folder structure in Git or any backup system of your choice. The data is plain-text and Git can be used to collaborate and share API calling data with a wide, distributed team. While you may not have the best "diff" experience because of the JSON format, this is sufficient for team collaboration. |
 | Business Friendly | :white_check_mark: | Karate Xplorer shows JSON responses in a human-friendly format (unique to Xplorer) that is ideal for demoing API calls to non-technical stakeholders. API product owners will be able to demo APIs to the business or end-users and customers. You also have the option to view the "raw" JSON |
 | Request and Response side-by-side | :white_check_mark: | Other tools show you only the response-body and response-headers, but it is important to see the actual request made also. Karate Xplorer is designed to show you both, side-by-side. This also has the benefit of serving as API documentation |
-| Long Sequences | :white_check_mark: | Unlike other tools, the UI design of Karate is designed so that you can see all calls within your sequence at the same time. You can expand or collapse each row for convenience. What this means is that your sequences are much more readable and presentable to non-technical stakeholders |
+| Readable Flows | :white_check_mark: | Unlike other tools, the UI design of Karate is designed so that you can see all calls within your sequence at the same time. You can expand or collapse each row for convenience. What this means is that your sequences are much more readable and presentable to non-technical stakeholders |
 | Label API calls | :white_check_mark: | Each call in a sequence can be given a friendly name that is clearly visible in the UI. This is very useful for helping others in your team understand the business context of your API sequence |
 | Re-use Payloads | :white_check_mark: | You can save JSON as a variable and re-use it in subsequent calls |
 | Modify JSON | :white_check_mark: | At any time you can mutate a JSON using JS to make it ready for subsequent calls and create complex and dynamic sequences that way |
