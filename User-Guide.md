@@ -138,6 +138,8 @@ Switching then becomes a matter of using the drop-down in the top menu-bar.
 
 The "Save" menu gives you the option to save the sequence currently being edited to your local-drive.
 
+Karate Xplorer sequence files have to have the **`.kxp`** extension.
+
 <img height="400" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/5e4e7d36-1cf4-4b15-abae-a38f362ce6bb">
 
 # Import
