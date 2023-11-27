@@ -1,3 +1,7 @@
+<img height="600" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/712d5c3c-2307-4fd3-83c8-43c259bca003">
+
+<div>&nbsp;</div>
+
 Karate **Xplorer** makes calling HTTP APIs easy and fun - and you can chain multiple calls to tell a story.
 
 One of the highlights is how you can view JSON as an easy-to-read grid. Karate Xplorer is a great way to show-off what your APIs can do to business users. You can also view payloads as raw-text, with syntax-coloring. 
@@ -5,6 +9,20 @@ One of the highlights is how you can view JSON as an easy-to-read grid. Karate X
 Both `Request` and `Response` are shown side by side for convenience. You can add user-friendly labels to each API call for even better readability. Scripting support allows you to scale from simple hard-coded requests to dynamic URLs, headers and payloads and un-limited "chained" calls.
 
 The application runs locally - which means that all your data is secure, you can test APIs that run on `localhost` or within your network, and you won't be blocked by [CORS restrictions](https://stackoverflow.com/a/10892392/143475).
+
+Here is a summary of features:
+
+* Call HTTP APIs without writing code
+* View responses in user-friendly tabular form
+* Quickly edit and re-try calls
+* Save calls to share or re-play later
+* Dynamically chain multiple calls
+* Switch between environments
+* Validate expected API behavior
+* Document API workflows
+* Save all data locally
+* Easily install and run locally
+* Call APIs on local-host or within your firewall
 
 > [!NOTE] 
 > For a detailed feature list and roadmap, refer to this page: [Features](https://github.com/karatelabs/karate-xplorer-public/wiki/Features)
