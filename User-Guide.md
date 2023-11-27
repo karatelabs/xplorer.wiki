@@ -102,13 +102,21 @@ See how easy it is to re-use a variable that happens to be JSON. Look at the `Bo
 
 # Embedded Expressions
 
-Coming Soon, support for Karate-style [JSON templating](https://github.com/karatelabs/karate#embedded-expressions) via variable substitution - for e.g. `{ foo: '#(bar)' }`
+You can dynamically change JSON payloads using Karate-style [JSON templating](https://github.com/karatelabs/karate#embedded-expressions) via variable substitution - for e.g. `{ foo: '#(bar)' }`.
+
+Here is an example of changing the `totalPrice` using the `bookingPrice` variable:
+
+<img height="450" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/f06eb353-ece0-4c1e-b55c-13cdb9230da5">
 
 # Global Variables
 
 You can add multiple variables that will be initialized at the start of a run. The `configUrl` is a "special" variable that will be used as a "default" if no URL is provided for an individual call. You can mix and match for convenience. For example you can change the URL for one single request, experiment with it and then change it back (or have it empty).
 
-<img width="851" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/7bfcdbb5-8e34-4375-b6ca-4df42ec4e3e1">
+<img height="250" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/27cc4a34-3fee-4d59-82f1-9a5264d0ed40">
+
+<div>&nbsp;</div>
+
+Note how we also set the data-type of `bookingPrice` to a number by using round-brackets.
 
 # JS Functions
 
@@ -116,15 +124,33 @@ Coming Soon
  
 # Environment Switching
 
-Coming Soon
+You can manage all environments in one view.
+
+<img height="400" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/d773ef67-5258-4eb6-9e9a-60a6dc39ed9b">
+
+<div>&nbsp;</div>
+
+Switching then becomes a matter of using the drop-down in the top menu-bar.
+
+<img height="300" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/71d7b71b-6f2b-4b7c-a83c-9216cc1a1ae9">
 
 # Saving Files
 
-Coming Soon
+The "Save" menu gives you the option to save the sequence currently being edited to your local-drive.
+
+<img height="400" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/5e4e7d36-1cf4-4b15-abae-a38f362ce6bb">
 
 # Import
 
-Coming Soon
+Click the `[...]` button on a step to bring up the "Import" option. 
+
+<img height="400" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/35f73e06-22af-4b95-966c-54da07716ed8">
+
+<div>&nbsp;</div>
+
+Then paste your API data into the text-field and click Submit.
+
+<img height="350" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/1a805fc2-f797-4bbd-a9e6-a94dc010d028">
 
 # Export
 
