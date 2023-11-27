@@ -18,9 +18,9 @@ Right now versions for Mac (`darwin`) and Windows (`win32-x64`) are available. I
 
 Extract the ZIP into a directory of your choice. Windows users can directly click on `start.bat`. Windows may show a warning message, but accept the error and proceed. Mac users can open a terminal in the `karate-xplorer` folder and run `./start`.
 
-By default the web-app starts on port 8080. You can go to this URL to start using Karate Xplorer: [http://localhost:8080](http://localhost:8080).
+By default the web-app starts on port 8090. You can go to this URL to start using Karate Xplorer: [http://localhost:8090](http://localhost:8090).
 
-If the application does not start because port 8080 is in use, you can change the port by passing a number as a command-line argument. Windows users can open a `cmd` window, change directory to `karate-xplorer` and do this to use port 9000: `start 9000`.
+If the application does not start because port 8090 is in use, you can change the port by passing a number as a command-line argument. Windows users can open a `cmd` window, change directory to `karate-xplorer` and do this to use port 9000: `start 9000`.
 
 Mac users can do this: `./start 9000`.
 
