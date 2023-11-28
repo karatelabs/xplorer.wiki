@@ -16,7 +16,7 @@
 | Environment Switching | :white_check_mark: | You will be able to define variables that are different for different environments, for e.g. "staging", "e2e" etc. This is useful to manage URLs and secrets |
 | View all Environments | :white_check_mark: | If you have multiple environments, you will be able to see all environments in one grid view. This is very convenient for eyeballing the differences between your environments in one-shot |
 | Mask Secrets | | Any variables marked as "secret" should be masked in the UI and even in the HTTP requests and responses shown on screen or rendered in any report or log |
-| Testing | | You will be able to write simple and complex assertions powered by Karate's powerful [`match`]() operator. While Karate Xplorer is focused on exploring and visualizing API flows, it is a great starting point to learn test-automation. You will be also able to export an Xplorer flow into a working Karate test |
+| Testing | | You will be able to write simple and complex assertions powered by Karate's powerful [`match`](https://github.com/karatelabs/karate#match) operator. While Karate Xplorer is focused on exploring and visualizing API flows, it is a great starting point to learn test-automation. You will be also able to export an Xplorer flow into a working Karate test |
 | Assertion Builder | | A no-code option to build assertions from a real response |
 | Export Karate Test | | Once you need assertions and running in parallel and CI / CD, you have to option to export your sequence to be used in Karate open-source / IDEs |
 | Before / After Scripts | :white_check_mark: | You can run JS expressions before and after each HTTP call. This is useful to save variables and data needed for subsequent calls |
