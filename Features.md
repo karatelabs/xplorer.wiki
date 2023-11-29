@@ -7,12 +7,9 @@
 | Local Install | :white_check_mark: | You install and run the application locally. No data needs to be saved in the cloud or outside your firewall. A local install is needed to be able to test APIs running on `localhost` or within your private network. |
 | Simple Install | :white_check_mark: | Karate Xplorer is packaged as a ZIP install to make it easy for adding to any machine and it is cross-platform (Windows, Mac, Linux). You don't need Visual Studio Code and business-users who are not comfortable with an IDE can easily use it |
 | Native Installer | | We are starting out with a ZIP install. Based on feedback, this is actually simpler for most teams, as you don't need admin rights. The downside is that you need to open a web-browser after you start the executable, and you need to kill the terminal / process manually when you are done. If you want an MSI file (Windows) or DMG (Mac) [let us know](https://github.com/karatelabs/karate-xplorer-public/issues). |
-| Import cURL | :white_check_mark: | This means you can import data from any application that exports cURL, for example Postman, your web-browser developer tools, etc |
+| Import cURL |  | This means you can import data from any application that exports cURL, for example Postman, your web-browser developer tools, etc |
+| Import Other | | Support for importing Postman Collections, HAR, Swagger, OpenAPI is work in progress |
 | Export cURL | | You may want to share API call data to developers and for other tools |
-| Import Postman Collections | | |
-| Import HAR files | | |
-| Import Swagger specs | | |
-| Import OpenAPI specs | | |
 | Environment Switching | :white_check_mark: | You will be able to define variables that are different for different environments, for e.g. "staging", "e2e" etc. This is useful to manage URLs and secrets |
 | View all Environments | :white_check_mark: | If you have multiple environments, you will be able to see all environments in one grid view. This is very convenient for eyeballing the differences between your environments in one-shot |
 | Mask Secrets | | Any variables marked as "secret" should be masked in the UI and even in the HTTP requests and responses shown on screen or rendered in any report or log |
@@ -32,9 +29,6 @@
 | Custom Doc / Visualization | | For some complex APIs it makes sense to re-format the JSON into a user-friendly view, for example by removing un-necessary data and formatting the core data into an HTML table. This is a great way to add rich documentation to the API sequence. This documentation is dynamic and can refer to variables or requests and responses |
 | Export HTML | | You will be able to export a sequence execution as plain HTML. The entire runtime of the session including your custom documentation, requests and responses can be saved and shared with project stakeholders |
 | Docker Option | | (planned) Enterprise users have the option of running Karate Xplorer as a shared Docker instance. This gives you the best of both worlds, you don't need to install on multiple machines, but still get the benefit of being able to test APIs within your firewall or private network |
-| Embed in Dev. Portal | | (planned) If you run Karate Xplorer as a self-hosted Docker instance, you will be able to publish API call information to your developer portal (e.g. Backstage) |
-| Mock Builder | | No-Code interface to build a mock using a real request and response, or to create a fake response from scratch |
-| API Designer | | Combination of mocks and documentation to prototype APIs in minutes and create documentation and tests at the same time. You will be able to export to OpenAPI |
 
 
 
