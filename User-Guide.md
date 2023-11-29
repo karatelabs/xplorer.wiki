@@ -40,8 +40,8 @@ If the application does not start because port 8090 is in use, you can change th
 
 | OS | To Start on port 8090 | To Use a different port |
 | -- | ----- | ------- |
-| Windows | Directly click and open `start.bat`.<br/>Windows may show a warning message, but accept the error and proceed. | Open a `cmd` window, change directory to `karate-xplorer` and enter this to use port 9000:<br/>`start 9000` |
-| Mac | Open a terminal in the `karate-xplorer` folder and run `./start` <br/>If you get a warning, run (one-time only):<br/>`xattr -dr com.apple.quarantine jre/bin/java` | run `./start 9000` |
+| Windows | Directly click and open `start.bat`. <br/> Windows may show a warning message, but accept the error and proceed. | Open a `cmd` window, change directory to `karate-xplorer` and enter this to use port 9000: <br/> `start 9000` |
+| Mac | Open a terminal in the `karate-xplorer` folder and run `./start` <br/> If you get a warning, run (one-time only):<br/>`xattr -dr com.apple.quarantine jre/bin/java` <br/>and repeat the first command | run `./start 9000` |
 
 Click on `Open` on the top menu-bar to experience built-in samples that show you the power of Karate Xplorer.
 
