@@ -1,5 +1,6 @@
 > [!NOTE]
 > If you would like to comment or add more to this list, please use the [issue tracker](https://github.com/karatelabs/karate-xplorer-public/issues).
+> Also see the [User Guide](https://github.com/karatelabs/karate-xplorer-public/wiki/User-Guide).
 
 ## API Client
 
