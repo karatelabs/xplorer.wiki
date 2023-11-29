@@ -44,7 +44,7 @@
 | ---------- | ----------- | ------- |
 | Local Install | :white_check_mark: | You install and run the application locally. No data needs to be saved in the cloud or outside your firewall. A local install is needed to be able to test APIs running on `localhost` or within your private network. |
 | Simple Install | :white_check_mark: | Karate Xplorer is packaged as a ZIP install to make it easy for adding to any machine and it is cross-platform (Windows, Mac, Linux). You don't need Visual Studio Code and business-users who are not comfortable with an IDE can easily use it |
-| Native Installer | | We are starting out with a ZIP install. Based on feedback, this is actually simpler for most teams, as you don't need admin rights. The downside is that you need to open a web-browser after you start the executable, and you need to kill the terminal / process manually when you are done. If you want an MSI file (Windows) or DMG (Mac) [let us know](https://github.com/karatelabs/karate-xplorer-public/issues). |
+| Native Installer | | We are starting out with a ZIP install. Based on initial feedback, this is actually simpler for most teams, as you don't need admin rights. The downside is that you need to open a web-browser after you start the executable, and you need to kill the terminal / process manually when you are done. If you want an MSI file (Windows) or DMG (Mac) [let us know](https://github.com/karatelabs/karate-xplorer-public/issues). |
 | Docker Option | | (planned) Enterprise users have the option of running Karate Xplorer as a shared Docker instance. This gives you the best of both worlds, you don't need to install on multiple machines, but still get the benefit of being able to test APIs within your firewall or private network |
 
 
