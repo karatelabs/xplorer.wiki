@@ -32,17 +32,15 @@ Download the ZIP file corresponding to your OS from the latest from the [Release
 
 Right now versions for Mac (`darwin`) and Windows (`win32-x64`) are available. If you need a version not yet supported, please [contact us](https://www.karatelabs.io/contact-us).
 
-Extract the ZIP into a directory of your choice. Then, depending on whether you are on Windows or Mac, take the actions as shown in the table below.
+Extract the ZIP into a directory of your choice. Then, depending on whether you are on Windows or Mac, follow the instructions below.
 
 By default the web-app starts on port 8090. You can go to this URL to start using Karate Xplorer: [http://localhost:8090](http://localhost:8090).
-
-If the application does not start because port 8090 is in use, you can change the port by passing a number as a command-line argument. 
 
 ## Windows
 * Directly click and open `start.bat`
 * Windows may show a warning message, but accept the error and proceed.
 
-If the application does not start because port 8090 is in use, you can change the port by passing a number as a command-line argument. 
+If the application does not start because port 8090 is in use, you can change the port by passing a number as a command-line argument. For example:
 * Open a `cmd` window
 * change directory to `karate-xplorer`
 * enter this command to use port 9000: **`start 9000`** 
@@ -51,12 +49,12 @@ If the application does not start because port 8090 is in use, you can change th
 * Open a terminal in the `karate-xplorer` folder and run **`./start`**
 * If you get a warning, re-try after running this (one-time only): **`xattr -dr com.apple.quarantine jre/bin/java`**
 
-If the application does not start because port 8090 is in use, you can change the port by passing a number as a command-line argument. 
+If the application does not start because port 8090 is in use, you can change the port by passing a number as a command-line argument. For example:
 * **`./start 9000`**
 
 # Demo Samples
 
-Click on `Open` on the top menu-bar to experience built-in samples that show you the power of Karate Xplorer.
+Click on `Open` on the top menu-bar to choose from a set of built-in samples that show you the power of Karate Xplorer.
 
 # Simple Requests
 
