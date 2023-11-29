@@ -36,12 +36,25 @@ Extract the ZIP into a directory of your choice. Then, depending on whether you 
 
 By default the web-app starts on port 8090. You can go to this URL to start using Karate Xplorer: [http://localhost:8090](http://localhost:8090).
 
-If the application does not start because port 8090 is in use, you can change the port by passing a number as a command-line argument. Windows users can open a `cmd` window, change directory to `karate-xplorer` and do this to use port 9000: `start 9000`.
+If the application does not start because port 8090 is in use, you can change the port by passing a number as a command-line argument. 
 
-| OS | To Start on port 8090 | To Use a different port |
-| -- | ----- | ------- |
-| Windows | Directly click and open `start.bat`. <br/> Windows may show a warning message, but accept the error and proceed. | Open a `cmd` window, change directory to `karate-xplorer` and enter this to use port 9000: <br/> `start 9000` |
-| Mac | Open a terminal in the `karate-xplorer` folder and run `./start` <br/> If you get a warning, run (one-time only):<br/>`xattr -dr com.apple.quarantine jre/bin/java` <br/>and repeat the first command | run `./start 9000` |
+## Windows
+* Directly click and open `start.bat`
+* Windows may show a warning message, but accept the error and proceed.
+
+If the application does not start because port 8090 is in use, you can change the port by passing a number as a command-line argument. 
+* Open a `cmd` window
+* change directory to `karate-xplorer`
+* enter this command to use port 9000: **`start 9000`** 
+
+## Mac
+* Open a terminal in the `karate-xplorer` folder and run **`./start`**
+* If you get a warning, re-try after running this (one-time only): **`xattr -dr com.apple.quarantine jre/bin/java`**
+
+If the application does not start because port 8090 is in use, you can change the port by passing a number as a command-line argument. 
+* **`./start 9000`**
+
+# Demo Samples
 
 Click on `Open` on the top menu-bar to experience built-in samples that show you the power of Karate Xplorer.
 
