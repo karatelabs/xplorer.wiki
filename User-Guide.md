@@ -25,26 +25,29 @@ Here is a summary of features:
 * Call APIs on local-host or within your firewall
 
 > [!NOTE] 
-> For a detailed feature list and roadmap, refer to this page: [Features](https://github.com/karatelabs/karate-xplorer-public/wiki/Features)
+> For a detailed feature list and roadmap, refer to this page: [Features](https://github.com/karatelabs/xplorer/wiki/Features)
 
 # Installing
-Download the ZIP file corresponding to your OS from here: [v0.1.0-SNAPSHOT](https://github.com/karatelabs/karate-xplorer-public/releases/tag/v0.1.0-SNAPSHOT).
+Download the ZIP file corresponding to your OS from the latest from the [Releases Page](https://github.com/karatelabs/xplorer/releases).
 
 Right now versions for Mac (`darwin`) and Windows (`win32-x64`) are available. If you need a version not yet supported, please [contact us](https://www.karatelabs.io/contact-us).
 
-Extract the ZIP into a directory of your choice. Windows users can directly click on `start.bat`. Windows may show a warning message, but accept the error and proceed. Mac users can open a terminal in the `karate-xplorer` folder and run `./start`.
+Extract the ZIP into a directory of your choice. Then, depending on whether you are on Windows or Mac, take the actions as shown in the table below.
 
 By default the web-app starts on port 8090. You can go to this URL to start using Karate Xplorer: [http://localhost:8090](http://localhost:8090).
 
 If the application does not start because port 8090 is in use, you can change the port by passing a number as a command-line argument. Windows users can open a `cmd` window, change directory to `karate-xplorer` and do this to use port 9000: `start 9000`.
 
-Mac users can do this: `./start 9000`.
+| OS | To Start on port 8090 | To Use a different port |
+| -- | ----- | ------- |
+| Windows | Directly click and open `start.bat`. <br/> Windows may show a warning message, but accept the error and proceed. | Open a `cmd` window, change directory to `karate-xplorer` and enter this to use port 9000: <br/> `start 9000` |
+| Mac | Open a terminal in the `karate-xplorer` folder and run `./start` | run `./start 9000` |
 
-Click on `Load / Save` on the top menu-bar to experience built-in samples that show you the power of Karate Xplorer. 
+Click on `Open` on the top menu-bar to experience built-in samples that show you the power of Karate Xplorer.
 
 # Simple Requests
 
-Click on `Run` (to run all requests) or the ⏯️ play button to step through the calls one at a time. You can set the URL, Path and HTTP Method. The body can edited as plain-text, and there is syntax support for JSON.
+Click on `Run` (to run all requests) or the :arrow_forward: button to step through the calls one at a time. You can set the URL, Path and HTTP Method. The body can edited as plain-text, and there is syntax support for JSON.
 
 <img height="400" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/df220393-5b3a-4ddb-88fa-a8417a247412">
 
