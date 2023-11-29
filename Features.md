@@ -32,7 +32,7 @@
 ## Import / Export
 | Capability | Implemented | Comment |
 | ---------- | ----------- | ------- |
-| Import cURL |  | This means you can import data from any application that exports cURL, for example Postman, your web-browser developer tools, etc |
+| Import cURL | :white_check_mark:  | This means you can import data from any application that exports cURL, for example Postman, your web-browser developer tools, etc |
 | Import Other | | Support for importing Postman Collections, HAR, Swagger, OpenAPI is work in progress |
 | Export cURL | | You may want to share API call data to developers and for other tools |
 | Export Karate Test | | When you want to turn your sequences into formal test-automation that can run in parallel and in CI / CD, you have the option to export your Xplorer scripts into [Karate `*.feature` files](https://github.com/karatelabs/karate#script-structure). This is how you can scale from exploratory-testing to full-fledged test-automation. |
