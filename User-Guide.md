@@ -47,7 +47,7 @@ If the application does not start because port 8090 is in use, you can change th
 
 ## Mac
 * Open a terminal in the `karate-xplorer` folder and run **`./start`**
-* If you get a warning, re-try after running this (one-time only): **`xattr -dr com.apple.quarantine jre/bin/java`**
+* If you get a warning, re-try after [running this](https://apple.stackexchange.com/a/202172) (one-time only): **`xattr -dr com.apple.quarantine jre/bin/java`**
 
 If the application does not start because port 8090 is in use, you can change the port by passing a number as a command-line argument. For example:
 * **`./start 9000`**
