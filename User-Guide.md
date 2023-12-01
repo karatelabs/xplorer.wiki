@@ -1,4 +1,4 @@
-<a href="https://youtu.be/53FFmxO_kOY?si=HHvF5fIoQRoN3HGs"><img height="600" src="https://github.com/karatelabs/xplorer/assets/915480/712d5c3c-2307-4fd3-83c8-43c259bca003"></a>
+<a href="https://youtu.be/53FFmxO_kOY?si=HHvF5fIoQRoN3HGs"><img height="550" src="https://github.com/karatelabs/xplorer/assets/915480/cd032498-dcca-48e0-8ad6-c6e62a1da46d"></a>
 
 <div>&nbsp;</div>
 
