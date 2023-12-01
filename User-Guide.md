@@ -1,4 +1,4 @@
-<a href="https://youtu.be/53FFmxO_kOY?si=HHvF5fIoQRoN3HGs"><img height="600" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/712d5c3c-2307-4fd3-83c8-43c259bca003"></a>
+<a href="https://youtu.be/53FFmxO_kOY?si=HHvF5fIoQRoN3HGs"><img height="600" src="https://github.com/karatelabs/xplorer/assets/915480/712d5c3c-2307-4fd3-83c8-43c259bca003"></a>
 
 <div>&nbsp;</div>
 
@@ -60,7 +60,7 @@ Click on `Open` on the top menu-bar to choose from a set of built-in samples tha
 
 Click on `Run` (to run all requests) or the :arrow_forward: button to step through the calls one at a time. You can set the URL, Path and HTTP Method. The body can edited as plain-text, and there is syntax support for JSON.
 
-<img height="400" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/df220393-5b3a-4ddb-88fa-a8417a247412">
+<img height="400" alt="image" src="https://github.com/karatelabs/xplorer/assets/915480/df220393-5b3a-4ddb-88fa-a8417a247412">
 
 # Chaining
 
@@ -68,7 +68,7 @@ Chaining can be done by directly referring to specific parts of the previous res
 
 For example, here we use a value from the previous response as a path parameter. The placeholder-substitution system uses the "dollar" and "curly braces" convention, for example: `${foo}`
 
-<img height="200" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/2ae72816-99a9-439d-94dd-ae7ed9424ad3">
+<img height="200" alt="image" src="https://github.com/karatelabs/xplorer/assets/915480/2ae72816-99a9-439d-94dd-ae7ed9424ad3">
 
 # Placeholders
 
@@ -78,7 +78,7 @@ URL | Path | Body | Headers | Params
 
 Examples of how you can dynamically set headers are shown below:
 
-<img width="581" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/d73cc7b4-2735-4246-8ca7-dc9be73d003b">
+<img width="581" alt="image" src="https://github.com/karatelabs/xplorer/assets/915480/d73cc7b4-2735-4246-8ca7-dc9be73d003b">
 
 <div>&nbsp;</div>
 
@@ -86,7 +86,7 @@ Header manipulation is essential for getting past many authorization schemes.
 
 Here below are examples of how to shape query parameters:
 
-<img height="300" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/71ee9628-e482-45db-87dc-d6ca0400ed6b">
+<img height="300" alt="image" src="https://github.com/karatelabs/xplorer/assets/915480/71ee9628-e482-45db-87dc-d6ca0400ed6b">
 
 # Advanced Scripting
 
@@ -94,13 +94,13 @@ You can "save" data that persists for the whole sequence. This is commonly neede
 
 For example you can use the `After` section to evaluate expressions. These are small snippets of simple JavaScript. Here we save `id` and `booking` for future reference. Note that the `booking` comes from the `request` ! This avoids the need for extensive cut-and-paste and can save you a lot of time.
 
-<img height="350" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/5232da39-5d97-4aac-8cec-f820c5717d13">
+<img height="350" alt="image" src="https://github.com/karatelabs/xplorer/assets/915480/5232da39-5d97-4aac-8cec-f820c5717d13">
 
 # JSON Manipulation
 
 Here we are updating JSON by evaluating an expression. We change one value within the `booking` payload in the `Before` section.
 
-<img height="300" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/d41b9dd8-c6f2-4d50-ac2d-3cfa2d9f7e76">
+<img height="300" alt="image" src="https://github.com/karatelabs/xplorer/assets/915480/d41b9dd8-c6f2-4d50-ac2d-3cfa2d9f7e76">
 
 # JSON Re-Use
 
@@ -112,7 +112,7 @@ This is most commonly used to set the `Request`:`Body`.
 
 See how easy it is to re-use a variable that happens to be JSON. Look at the `Body` below set to `(booking)`.
 
-<img height="400" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/d2e161fd-b8bc-4f95-960f-fe9265267041">
+<img height="400" alt="image" src="https://github.com/karatelabs/xplorer/assets/915480/d2e161fd-b8bc-4f95-960f-fe9265267041">
 
 # Embedded Expressions
 
@@ -120,13 +120,13 @@ You can dynamically change JSON payloads using Karate-style [JSON templating](ht
 
 Here is an example of changing the `totalPrice` using the `bookingPrice` variable:
 
-<img height="450" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/f06eb353-ece0-4c1e-b55c-13cdb9230da5">
+<img height="450" alt="image" src="https://github.com/karatelabs/xplorer/assets/915480/f06eb353-ece0-4c1e-b55c-13cdb9230da5">
 
 # Global Variables
 
 You can add multiple variables that will be initialized at the start of a run. The `configUrl` is a "special" variable that will be used as a "default" if no URL is provided for an individual call. You can mix and match for convenience. For example you can change the URL for one single request, experiment with it and then change it back (or have it empty).
 
-<img height="250" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/27cc4a34-3fee-4d59-82f1-9a5264d0ed40">
+<img height="250" alt="image" src="https://github.com/karatelabs/xplorer/assets/915480/27cc4a34-3fee-4d59-82f1-9a5264d0ed40">
 
 <div>&nbsp;</div>
 
@@ -140,13 +140,13 @@ Coming Soon
 
 You can manage all environments in one view.
 
-<img height="400" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/d773ef67-5258-4eb6-9e9a-60a6dc39ed9b">
+<img height="400" alt="image" src="https://github.com/karatelabs/xplorer/assets/915480/d773ef67-5258-4eb6-9e9a-60a6dc39ed9b">
 
 <div>&nbsp;</div>
 
 Switching then becomes a matter of using the drop-down in the top menu-bar.
 
-<img height="300" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/71d7b71b-6f2b-4b7c-a83c-9216cc1a1ae9">
+<img height="300" alt="image" src="https://github.com/karatelabs/xplorer/assets/915480/71d7b71b-6f2b-4b7c-a83c-9216cc1a1ae9">
 
 # Saving Files
 
@@ -154,19 +154,19 @@ The "Save" menu gives you the option to save the sequence currently being edited
 
 Karate Xplorer sequence files have to have the **`.kxp`** extension.
 
-<img height="400" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/5e4e7d36-1cf4-4b15-abae-a38f362ce6bb">
+<img height="400" alt="image" src="https://github.com/karatelabs/xplorer/assets/915480/5e4e7d36-1cf4-4b15-abae-a38f362ce6bb">
 
 # Import
 
 Click the `[...]` button on a step to bring up the "Import" option. 
 
-<img height="400" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/35f73e06-22af-4b95-966c-54da07716ed8">
+<img height="400" alt="image" src="https://github.com/karatelabs/xplorer/assets/915480/35f73e06-22af-4b95-966c-54da07716ed8">
 
 <div>&nbsp;</div>
 
 Then paste your API data into the text-field and click Submit.
 
-<img height="350" alt="image" src="https://github.com/karatelabs/karate-xplorer-public/assets/915480/1a805fc2-f797-4bbd-a9e6-a94dc010d028">
+<img height="350" alt="image" src="https://github.com/karatelabs/xplorer/assets/915480/1a805fc2-f797-4bbd-a9e6-a94dc010d028">
 
 # Export
 
