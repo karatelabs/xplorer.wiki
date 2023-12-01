@@ -10,7 +10,12 @@ Both `Request` and `Response` are shown side by side for convenience. You can ad
 
 The application runs locally - which means that all your data is secure, you can test APIs that run on `localhost` or within your network, and you won't be blocked by [CORS restrictions](https://stackoverflow.com/a/10892392/143475).
 
-Here is a summary of features:
+**Here is a summary of features:**
+
+<table>
+<tr>
+
+<td>
 
 * Call HTTP APIs without writing code
 * View responses in user-friendly tabular form
@@ -24,8 +29,15 @@ Here is a summary of features:
 * Easily install and run locally
 * Call APIs on local-host or within your firewall
 
+</td>
+<td>
+
 > [!NOTE] 
-> For a detailed feature list and roadmap, refer to this page: [Features](https://github.com/karatelabs/xplorer/wiki/Features)
+> For a detailed feature list and roadmap, <br/>refer to this page: [Features](https://github.com/karatelabs/xplorer/wiki/Features)
+
+</td>
+</tr>
+</table>
 
 # Installing
 Download the ZIP file corresponding to your OS from the latest from the [Releases Page](https://github.com/karatelabs/xplorer/releases).
