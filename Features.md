@@ -17,6 +17,7 @@
 
 | Capability | Implemented | Comment |
 | ---------- | ----------- | ------- |
+| Re-use URL Base | :white_check_mark: | You have the option to set the common URL base as a [global variable](https://github.com/karatelabs/xplorer/wiki/User-Guide#global-variables), which means that steps just need to specify the path. This aligns to REST standards, reduces the effort needed to make a call and encourages API chaining. You can always over-ride the URL per-step |
 | Label API calls | :white_check_mark: | Each call in a sequence can be given a friendly name that is clearly visible in the UI. This is very useful for helping others in your team understand the business context of your API sequence |
 | Input Prompts | | When you need to keep switching between some values for request data, and switching environments is too "heavy weight", you can do this via the (planned) "Inputs" tab. Here you can set up drop-downs or input-text-fields that modify variables, that in-turn dynamically drive the request body, param or header values |
 | Request and Response side-by-side | :white_check_mark: | Other tools show you only the response-body and response-headers, but it is important to see the actual request made also. Karate Xplorer is designed to show you both, side-by-side. This also has the benefit of serving as API documentation |
