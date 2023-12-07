@@ -1,8 +1,6 @@
-Config variables have the effect of changing global "behavior" and are identified by a leading underscore (`_`) for example `_url`. 
+Config variables have the effect of changing global "behavior" and are identified by a leading underscore, for example: `_url`. 
 
 Anything set this way will apply to all requests, unless you over-ride them. Any other variables will be treated as normal [global variables](https://github.com/karatelabs/xplorer/wiki/User-Guide#global-variables).
-
-Here are all the available config variables. 
 
 | Name | Type | Effect |
 | ---- | ---- | ------ |
