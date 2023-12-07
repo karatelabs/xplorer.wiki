@@ -9,7 +9,7 @@ Here are all the available config variables.
 | `_url` | string | Default "base URL" for all requests |
 | `_headers` | json | Sets headers for all requests |
 | `_cookies` | json | Sets cookies for all requests |
-| `_ssl` | boolean / json | Set this to `true` if you have to test HTTPS and the server is strict |
+| `_ssl` | boolean / json | Set this to `(true)` if you have to test HTTPS and the server is strict |
 | `_charset` | string | Set this to `(null)` if you want to not append `; charset=UTF-8` to the `Content-Type` header |
 | `_followRedirects` | boolean | Set this to `(false)` to not follow redirects by default |
 | `_connectTimeout` | number | Increase the connect timeout which defaults to `(30000)` (30 seconds) |
