@@ -134,13 +134,15 @@ Here is an example of changing the `totalPrice` using the `bookingPrice` variabl
 
 # Global Variables
 
-You can add multiple variables that will be initialized at the start of a run. The `configUrl` is a "special" variable that will be used as a "default" if no URL is provided for an individual call. You can mix and match for convenience. For example you can change the URL for one single request, experiment with it and then change it back (or have it empty).
+You can add multiple variables that will be initialized at the start of a run. The `_url` is a "special" [config variable](https://github.com/karatelabs/xplorer/wiki/Config-Variables) that will be used as a "default" if no URL is provided for an individual call. You can mix and match for convenience. For example you can change the URL for one single request, experiment with it and then change it back (or have it empty).
 
-<img height="250" alt="image" src="https://github.com/karatelabs/xplorer/assets/915480/27cc4a34-3fee-4d59-82f1-9a5264d0ed40">
+<img height="250" alt="image" src="https://github.com/karatelabs/xplorer/assets/915480/8427e825-ff96-46dd-b987-f5e72a46ef2c">
 
 <div>&nbsp;</div>
 
-Note how we also set the data-type of `bookingPrice` to a number by using round-brackets.
+Note how we also set the data-type of `bookingPrice` to a number by using round-brackets. You do the same for boolean values. 
+
+And in the case where you want to set a value to null, use: `(null)`.
 
 # JS Functions
 
