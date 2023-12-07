@@ -72,6 +72,8 @@ Click on `Run` (to run all requests) or the :arrow_forward: button to step throu
 
 <img height="400" alt="image" src="https://github.com/karatelabs/xplorer/assets/915480/df220393-5b3a-4ddb-88fa-a8417a247412">
 
+If you want the URL to be set "globally" you can do this via a global [Config Variable](https://github.com/karatelabs/xplorer/wiki/Config-Variables).
+
 # Chaining
 
 Chaining can be done by directly referring to specific parts of the previous response. This can be done using expressions in this form: `${response.body.someName}`.
