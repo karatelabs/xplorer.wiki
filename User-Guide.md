@@ -68,11 +68,11 @@ Click on `Open` on the top menu-bar to choose from a set of built-in samples tha
 
 # Simple Requests
 
-Click on `Run` (to run all requests) or the :arrow_forward: button to step through the calls one at a time. You can set the URL, Path and HTTP Method. The body can edited as plain-text, and there is syntax support for JSON.
+Click on `Run` (to run all requests) or the :arrow_forward: button to step through the calls one at a time. You can set the URL, Path and HTTP Method. The body can be edited as plain-text, and there is syntax support for JSON.
 
 <img height="400" alt="image" src="https://github.com/karatelabs/xplorer/assets/915480/df220393-5b3a-4ddb-88fa-a8417a247412">
 
-If you want the URL to be set "globally" you can do this via a global [Config Variable](https://github.com/karatelabs/xplorer/wiki/Config-Variables).
+If you want the URL to be set "globally" you can do this via a global [Config Variable](#global-variables.
 
 # Chaining
 
