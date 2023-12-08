@@ -72,7 +72,9 @@ Click on `Run` (to run all requests) or the :arrow_forward: button to step throu
 
 <img height="400" alt="image" src="https://github.com/karatelabs/xplorer/assets/915480/df220393-5b3a-4ddb-88fa-a8417a247412">
 
-If you want the URL to be set "globally" you can do this via a global [Config Variable](#global-variables.
+<div>&nbsp;</div>
+
+If you want the URL to be set "globally" you can do this via a global [Config Variable](#global-variables).
 
 # Chaining
 
