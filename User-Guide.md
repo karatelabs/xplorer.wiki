@@ -186,4 +186,10 @@ Then paste your API data into the text-field and click Submit.
 
 # Export
 
-Coming Soon
+You can also convert Postman, OpenAPI, Swagger, cURL and HAR formats and export them to [Karate]() scripts in one step. Click `Open` and then the `Import` button. You can paste API data into the left text-area and click `Import` to see the Karate equivalent.
+
+<img height="400" src="https://github.com/karatelabs/xplorer/assets/915480/ebfdcf8f-6101-4b5d-8fba-7423c02179f4">
+
+<div>&nbsp;</div>
+
+You also have the option to open the API data in Xplorer itself and make requests.
