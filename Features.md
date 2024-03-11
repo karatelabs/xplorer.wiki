@@ -34,10 +34,9 @@
 ## Import / Export
 | Capability | Implemented | Comment |
 | ---------- | ----------- | ------- |
-| Import cURL | :white_check_mark:  | This means you can import data from any application that exports cURL, for example Postman, your web-browser developer tools, etc |
-| Import Other | | Support for importing Postman Collections, HAR, Swagger, OpenAPI is work in progress |
+| Import | :white_check_mark: | Support for importing cURL, Postman Collections, HAR, Swagger, OpenAPI (right now you can also [convert imported API data to Karate scripts](https://github.com/karatelabs/xplorer/wiki/User-Guide#export)) |
 | Export cURL | | You may want to share API call data to developers and for other tools |
-| Export Karate Test | | When you want to turn your sequences into formal test-automation that can run in parallel and in CI / CD, you have the option to export your Xplorer scripts into [Karate `*.feature` files](https://github.com/karatelabs/karate#script-structure). This is how you can scale from exploratory-testing to full-fledged test-automation. |
+| Export Karate Test | *(see Import) | When you want to turn your sequences into formal test-automation that can run in parallel and in CI / CD, you have the option to export your Xplorer scripts into [Karate `*.feature` files](https://github.com/karatelabs/karate#script-structure). This is how you can scale from exploratory-testing to full-fledged test-automation. |
 | Export HTML | | You will be able to export a sequence execution as plain HTML. The entire runtime of the session including your custom documentation, requests and responses can be saved and shared with project stakeholders |
 
 ## Install
