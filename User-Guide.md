@@ -1,3 +1,7 @@
+<img height="550" alt="image" src="https://github.com/user-attachments/assets/6924383b-5826-4c63-8124-23d42276665f">
+
+<div>&nbsp;</div>
+
 Karate **Xplorer** makes calling HTTP APIs easy and fun - and you can chain multiple calls to tell a story. [Watch Video](https://youtu.be/PWfQtFzGSXI?si=uCEn6gtxRhUdmGYA)
 
 One of the highlights is how you can view JSON as an easy-to-read grid. Karate Xplorer is a great way to show-off what your APIs can do to business users. You can also view payloads as raw-text, with syntax-coloring. 
