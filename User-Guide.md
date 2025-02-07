@@ -67,7 +67,7 @@ Click on `Run All` (to run all requests) or the :arrow_forward: button to step t
 
 <div>&nbsp;</div>
 
-If you want the URL to be set "globally" you can do this via a global [Config Variable](#global-variables).
+If you want the URL to be set "globally" you can do this via a global [Config Variable](#global-variables). Use the [Options > Show Configuration] menu to open the right panel and view or edit the environment variables.
 
 # Chaining
 
@@ -101,13 +101,13 @@ You can "save" data that persists for the whole sequence. This is commonly neede
 
 For example you can use the `After` section to evaluate expressions. These are small snippets of simple JavaScript. Here we save `id` and `booking` for future reference. Note that the `booking` comes from the `request` ! This avoids the need for extensive cut-and-paste and can save you a lot of time.
 
-<img height="350" alt="image" src="https://github.com/karatelabs/xplorer/assets/915480/5232da39-5d97-4aac-8cec-f820c5717d13">
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/3ff7d3b7-4d67-44e0-b3e3-1665991130d5">
 
 # JSON Manipulation
 
 Here we are updating JSON by evaluating an expression. We change one value within the `booking` payload in the `Before` section.
 
-<img height="300" alt="image" src="https://github.com/karatelabs/xplorer/assets/915480/d41b9dd8-c6f2-4d50-ac2d-3cfa2d9f7e76">
+<img height="250" alt="image" src="https://github.com/user-attachments/assets/7f56d3b5-2f10-4867-9495-baedec4149ed">
 
 # JSON Re-Use
 
