@@ -75,7 +75,7 @@ Chaining can be done by directly referring to specific parts of the previous res
 
 For example, here we use a value from the previous response as a path parameter. The placeholder-substitution system uses the "dollar" and "curly braces" convention, for example: `${foo}`
 
-<img height="200" alt="image" src="https://github.com/karatelabs/xplorer/assets/915480/2ae72816-99a9-439d-94dd-ae7ed9424ad3">
+<img height="200" alt="image" src="https://github.com/user-attachments/assets/b254c19b-a362-4f60-8a5f-0629c3965b92">
 
 # Placeholders
 
@@ -85,7 +85,7 @@ URL | Path | Body | Headers | Params
 
 Examples of how you can dynamically set headers are shown below:
 
-<img width="581" alt="image" src="https://github.com/karatelabs/xplorer/assets/915480/d73cc7b4-2735-4246-8ca7-dc9be73d003b">
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/8192a1ea-dd51-40da-873b-4c0085e502e6">
 
 <div>&nbsp;</div>
 
@@ -93,7 +93,7 @@ Header manipulation is essential for getting past many authorization schemes.
 
 Here below are examples of how to shape query parameters:
 
-<img height="300" alt="image" src="https://github.com/karatelabs/xplorer/assets/915480/71ee9628-e482-45db-87dc-d6ca0400ed6b">
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/7e28f343-e11f-4ebb-84bc-bb4a787970fe">
 
 # Advanced Scripting
 
