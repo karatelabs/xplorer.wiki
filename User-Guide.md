@@ -52,8 +52,7 @@ Extract the ZIP into a directory of your choice. Then, depending on whether you 
 | Windows | Mac / Linux |
 | ------- | ----------- |
 | Directly click and open `start.bat` | Open a **Terminal** in the `karate-xplorer` folder and run **`./start`** |
-| Windows may show a warning message, but accept the error and proceed | You can now close the Terminal without issues |
-| The first time, it may take a minute for the window to appear, so be patient | | 
+| The first time, it may take a minute for the window to appear, so be patient | You can now close the Terminal without issues |
 
 # Demo Samples
 
