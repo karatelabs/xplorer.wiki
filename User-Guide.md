@@ -45,7 +45,7 @@ Download the ZIP file corresponding to your OS from the latest from the [Release
 | win32-x86_64 | macosx-aarch64 | macosx-x86_64 | (contact us)  |
 
 > [!NOTE]  
-> A native installer is on the [roadmap](https://github.com/karatelabs/xplorer/wiki/Features#install). If you face issues or if you want us to add support for your OS, please [raise an ticket](https://github.com/karatelabs/xplorer/issues) or [contact us](https://www.karatelabs.io/contact-us).
+> A native installer is on the [roadmap](https://github.com/karatelabs/xplorer/wiki/Features#install). If you face issues or if you want us to add support for your OS, please [raise open a ticket](https://github.com/karatelabs/xplorer/issues) or [contact us](https://www.karatelabs.io/contact-us).
 
 Extract the ZIP into a directory of your choice. Then, depending on whether you are on Windows or Mac, follow the instructions below.
 
