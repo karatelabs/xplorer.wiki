@@ -2,9 +2,9 @@
 
 <div>&nbsp;</div>
 
-Karate **Xplorer** makes calling HTTP APIs easy and fun - and you can chain multiple calls to tell a story. [Watch Video](https://youtu.be/PWfQtFzGSXI?si=uCEn6gtxRhUdmGYA)
+**Xplorer** makes calling HTTP APIs easy and fun - and you can chain multiple calls to tell a story. [Watch Video](https://youtu.be/PWfQtFzGSXI?si=uCEn6gtxRhUdmGYA)
 
-One of the highlights is how you can view JSON as an easy-to-read grid. Karate Xplorer is a great way to show-off what your APIs can do to business users. You can also view payloads as raw-text, with syntax-coloring. 
+One of the highlights is how you can view JSON as an easy-to-read grid. Xplorer is a great way to show-off what your APIs can do to business users. You can also view payloads as raw-text, with syntax-coloring. 
 
 Both `Request` and `Response` are shown side by side for convenience. You can add user-friendly labels to each API call for even better readability. Scripting support allows you to scale from simple hard-coded requests to dynamic URLs, headers and payloads and un-limited "chained" calls.
 
