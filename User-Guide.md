@@ -100,7 +100,7 @@ You can "save" data that persists for the whole sequence. This is commonly neede
 
 For example you can use the `After` section to evaluate expressions. These are small snippets of simple JavaScript. Here we save `id` and `booking` for future reference. Note that the `booking` comes from the `request` ! This avoids the need for extensive cut-and-paste and can save you a lot of time.
 
-<img height="300" alt="image" src="https://github.com/user-attachments/assets/3ff7d3b7-4d67-44e0-b3e3-1665991130d5">
+<img height="250" alt="image" src="https://github.com/user-attachments/assets/3ff7d3b7-4d67-44e0-b3e3-1665991130d5">
 
 # JSON Manipulation
 
@@ -154,7 +154,7 @@ Coming Soon
 
 You can manage all environments in one view.
 
-<img height="400" alt="image" src="https://github.com/user-attachments/assets/0dfc362e-066e-40e2-9554-7ec5d40e2051">
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/0dfc362e-066e-40e2-9554-7ec5d40e2051">
 
 <div>&nbsp;</div>
 
