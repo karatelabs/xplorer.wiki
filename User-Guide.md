@@ -170,6 +170,9 @@ Karate Xplorer sequence files have to have the **`.kxp`** extension.
 
 # Import
 
+> [!NOTE]
+> To be able to use or convert imported data in Xplorer requires a paid subscription.
+
 This is a tab in the right panel which can be opened via the menu [Options > Show Configuration]. Click on the [Open File] button to import any valid file.
 
 > [!NOTE]
