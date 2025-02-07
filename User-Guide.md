@@ -47,8 +47,8 @@ Extract the ZIP into a directory of your choice. Then, depending on whether you 
 
 | Windows | Linux / Mac |
 | ------- | ----------- |
-| * Directly click and open `start.bat` | * First time (after un-zip) open a **Terminal** in the `karate-xplorer` folder and run **`./start`** |
-| * Windows may show a warning message, but accept the error and proceed | * Once you have used a new ZIP package, clicking directly on the file called **`./start`** will work |
+| * Directly click and open `start.bat` | Open a **Terminal** in the `karate-xplorer` folder and run **`./start`** |
+| * Windows may show a warning message, but accept the error and proceed | You can now close the Terminal without issues |
 
 # Demo Samples
 
