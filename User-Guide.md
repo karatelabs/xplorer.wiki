@@ -133,15 +133,19 @@ Here is an example of changing the `totalPrice` using the `bookingPrice` variabl
 
 You can add multiple variables that will be initialized at the start of a run. The `_url` is a "special" [config variable](https://github.com/karatelabs/xplorer/wiki/Config-Variables) that will be used as a "default" if no URL is provided for an individual call. 
 
-You can mix and match for convenience. For example you can change the URL for one single request, experiment with it and then change it back (or have it empty). You can also have a `_url` defined as an [Environment Variable](#environment-switching).
-
-<img height="400" alt="image" src="https://github.com/user-attachments/assets/f8822a32-4ff6-494b-ba7b-b99a66966cb0">
+You can mix and match for convenience. For example you can change the URL for one single request, experiment with it and then change it back (or have it empty). You can also have a `_url` defined as an [Environment Variable](#environment-switching) as shown in the next example.
 
 <div>&nbsp;</div>
 
-Note how we also set the data-type of `bookingPrice` to a number by using round-brackets. You do the same for boolean values. 
+<img height="280" alt="image" src="https://github.com/user-attachments/assets/f8822a32-4ff6-494b-ba7b-b99a66966cb0">
 
-And in the case where you want to set a value to null, use: `(null)`.
+The example below shows how we can also set the data-type. Here, `bookingPrice` is expressed as a number by using round-brackets. You do the same for boolean values.
+
+<div>&nbsp;</div>
+
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/4e65d407-e51a-478c-8a60-6659336279ca" />
+
+And in the rare case where you want to set a value to null, use: `(null)`.
 
 # JS Functions
 
@@ -151,40 +155,33 @@ Coming Soon
 
 You can manage all environments in one view.
 
-<img height="400" alt="image" src="https://github.com/karatelabs/xplorer/assets/915480/d773ef67-5258-4eb6-9e9a-60a6dc39ed9b">
+<img height="400" alt="image" src="https://github.com/user-attachments/assets/0dfc362e-066e-40e2-9554-7ec5d40e2051">
 
 <div>&nbsp;</div>
 
 Switching then becomes a matter of using the drop-down in the top menu-bar.
 
-<img height="300" alt="image" src="https://github.com/karatelabs/xplorer/assets/915480/71d7b71b-6f2b-4b7c-a83c-9216cc1a1ae9">
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/d239fd25-3c3d-4cc2-9dff-2738e30bca9b">
 
 # Saving Files
 
-The "Save" menu gives you the option to save the sequence currently being edited to your local-drive.
+The [File > Save] menu gives you the option to save the sequence currently being edited to your local-drive.
 
 Karate Xplorer sequence files have to have the **`.kxp`** extension.
 
-<img height="400" alt="image" src="https://github.com/karatelabs/xplorer/assets/915480/5e4e7d36-1cf4-4b15-abae-a38f362ce6bb">
-
 # Import
 
-Click the `[...]` button on a step to bring up the "Import" option. 
+This is a tab in the right panel which can be opened via the menu [Options > Show Configuration]. Click on the [Open File] button to import any valid file.
 
-<img height="400" alt="image" src="https://github.com/karatelabs/xplorer/assets/915480/35f73e06-22af-4b95-966c-54da07716ed8">
+> [!NOTE]
+> Support for OpenAPI, Swagger, cURL and HAR files is coming soon
+
+<img height="600" alt="image" src="https://github.com/user-attachments/assets/04e3fb27-fab4-4c1e-a182-2b703fb2f170">
 
 <div>&nbsp;</div>
 
-Then paste your API data into the text-field and click Submit.
-
-<img height="350" alt="image" src="https://github.com/karatelabs/xplorer/assets/915480/1a805fc2-f797-4bbd-a9e6-a94dc010d028">
+Once imported you can click on each row-item of the API data imported and add it to your Xplorer sequence.
 
 # Export
 
-You can also convert Postman, OpenAPI, Swagger, cURL and HAR formats and export them to [Karate]() scripts in one step. Click `Open` and then the `Import` button. You can paste API data into the left text-area and click `Import` to see the Karate equivalent.
-
-<img height="400" src="https://github.com/karatelabs/xplorer/assets/915480/ebfdcf8f-6101-4b5d-8fba-7423c02179f4">
-
-<div>&nbsp;</div>
-
-You also have the option to open the API data in Xplorer itself and make requests.
+Coming soon.
