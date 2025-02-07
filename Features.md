@@ -29,6 +29,7 @@
 | Assertion Builder | | A no-code option to build assertions from a real response |
 | View all Environments | :white_check_mark: | If you have multiple environments, you will be able to see all environments in one grid view. This is very convenient for eyeballing the differences between your environments in one-shot |
 | Simpler Scripting | :white_check_mark: | The concept of sequence variables is "built-in", and most chaining needs are achieved either by directly referring to the previous response or by setting a named variable that will be used by the next request. Most of the time, you don't need to write raw JavaScript |
+| Drag and Drop Scripting | | Allow business users to create chained sequences and payload assertions by drag-and drop.
 | Re-use JSON | :white_check_mark: | You can save JSON as a variable and re-use it in subsequent calls |
 | Modify JSON | :white_check_mark: | At any time you can mutate a JSON using JS to make it ready for subsequent calls and create complex and dynamic sequences that way |
 | Business Friendly | :white_check_mark: | Karate Xplorer shows JSON responses in a human-friendly format (unique to Xplorer) that is ideal for demoing API calls to non-technical stakeholders. API product owners will be able to demo APIs to the business or end-users and customers. You also have the option to view the "raw" JSON |
