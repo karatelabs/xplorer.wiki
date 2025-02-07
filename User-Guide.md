@@ -41,7 +41,7 @@ The application runs locally - which means that all your data is secure, you can
 Download the ZIP file corresponding to your OS from the latest from the [Releases Page](https://github.com/karatelabs/xplorer/releases). Right now versions for Mac (`darwin`) and Windows (`win32-x64`) are available. 
 
 > [!NOTE]  
-> A native installer is on the [roadmap](https://github.com/karatelabs/xplorer/wiki/Features#install). If you need a version not yet supported or face issues, please [raise an ticket](https://github.com/karatelabs/xplorer/issues) or [contact us](https://www.karatelabs.io/contact-us).
+> A native installer is on the [roadmap](https://github.com/karatelabs/xplorer/wiki/Features#install). If you face issues or if you want us to add support for your OS, please [raise an ticket](https://github.com/karatelabs/xplorer/issues) or [contact us](https://www.karatelabs.io/contact-us).
 
 Extract the ZIP into a directory of your choice. Then, depending on whether you are on Windows or Mac, follow the instructions below.
 
