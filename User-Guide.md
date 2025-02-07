@@ -119,7 +119,7 @@ This is most commonly used to set the `Request`:`Body`.
 
 See how easy it is to re-use a variable that happens to be JSON. Look at the `Body` below set to `(booking)`.
 
-<img height="400" alt="image" src="https://github.com/karatelabs/xplorer/assets/915480/d2e161fd-b8bc-4f95-960f-fe9265267041">
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/b0322d7d-49e3-4ee3-8088-fa42e781bca9">
 
 # Embedded Expressions
 
@@ -127,13 +127,15 @@ You can dynamically change JSON payloads using Karate-style [JSON templating](ht
 
 Here is an example of changing the `totalPrice` using the `bookingPrice` variable:
 
-<img height="450" alt="image" src="https://github.com/karatelabs/xplorer/assets/915480/f06eb353-ece0-4c1e-b55c-13cdb9230da5">
+<img height="350" alt="image" src="https://github.com/user-attachments/assets/daa6406a-2c4e-4ff7-ba6f-1ef4055c82ae">
 
 # Global Variables
 
-You can add multiple variables that will be initialized at the start of a run. The `_url` is a "special" [config variable](https://github.com/karatelabs/xplorer/wiki/Config-Variables) that will be used as a "default" if no URL is provided for an individual call. You can mix and match for convenience. For example you can change the URL for one single request, experiment with it and then change it back (or have it empty).
+You can add multiple variables that will be initialized at the start of a run. The `_url` is a "special" [config variable](https://github.com/karatelabs/xplorer/wiki/Config-Variables) that will be used as a "default" if no URL is provided for an individual call. 
 
-<img height="250" alt="image" src="https://github.com/karatelabs/xplorer/assets/915480/8427e825-ff96-46dd-b987-f5e72a46ef2c">
+You can mix and match for convenience. For example you can change the URL for one single request, experiment with it and then change it back (or have it empty). You can also have a `_url` defined as an [Environment Variable](#environment-switching).
+
+<img height="400" alt="image" src="https://github.com/user-attachments/assets/f8822a32-4ff6-494b-ba7b-b99a66966cb0">
 
 <div>&nbsp;</div>
 
