@@ -38,14 +38,18 @@ The application runs locally - which means that all your data is secure, you can
 </table>
 
 # Installing
-Download the ZIP file corresponding to your OS from the latest from the [Releases Page](https://github.com/karatelabs/xplorer/releases). Right now versions for Mac (`darwin`) and Windows (`win32-x64`) are available. 
+Download the ZIP file corresponding to your OS from the latest from the [Releases Page](https://github.com/karatelabs/xplorer/releases).
+
+| Windows      | Mac M1 - M4    | Mac Intel     | Linux         |
+| ------------ | -------------- | ------------- | ------------- |
+| win32-x86_64 | macosx-aarch64 | macosx-x86_64 | (contact us)  |
 
 > [!NOTE]  
 > A native installer is on the [roadmap](https://github.com/karatelabs/xplorer/wiki/Features#install). If you face issues or if you want us to add support for your OS, please [raise an ticket](https://github.com/karatelabs/xplorer/issues) or [contact us](https://www.karatelabs.io/contact-us).
 
 Extract the ZIP into a directory of your choice. Then, depending on whether you are on Windows or Mac, follow the instructions below.
 
-| Windows | Linux / Mac |
+| Windows | Mac / Linux |
 | ------- | ----------- |
 | Directly click and open `start.bat` | Open a **Terminal** in the `karate-xplorer` folder and run **`./start`** |
 | Windows may show a warning message, but accept the error and proceed | You can now close the Terminal without issues |
@@ -53,13 +57,13 @@ Extract the ZIP into a directory of your choice. Then, depending on whether you 
 
 # Demo Samples
 
-Click on `Open` on the top menu-bar to choose from a set of built-in samples that show you the power of Karate Xplorer.
+Use the [Help > Samples] menu to choose from a set of built-in samples that show you the power of Xplorer.
 
 # Simple Requests
 
-Click on `Run` (to run all requests) or the :arrow_forward: button to step through the calls one at a time. You can set the URL, Path and HTTP Method. The body can be edited as plain-text, and there is syntax support for JSON.
+Click on `Run All` (to run all requests) or the :arrow_forward: button to step through the calls one at a time. You can set the URL, Path and HTTP Method. The body can be edited as plain-text, and there is syntax support for JSON.
 
-<img height="400" alt="image" src="https://github.com/karatelabs/xplorer/assets/915480/df220393-5b3a-4ddb-88fa-a8417a247412">
+<img height="400" alt="image" src="https://github.com/user-attachments/assets/e3069f30-1ebe-45f9-aee3-8416580dbfc0">
 
 <div>&nbsp;</div>
 
