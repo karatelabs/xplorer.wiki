@@ -38,29 +38,17 @@ The application runs locally - which means that all your data is secure, you can
 </table>
 
 # Installing
-Download the ZIP file corresponding to your OS from the latest from the [Releases Page](https://github.com/karatelabs/xplorer/releases).
+Download the ZIP file corresponding to your OS from the latest from the [Releases Page](https://github.com/karatelabs/xplorer/releases). Right now versions for Mac (`darwin`) and Windows (`win32-x64`) are available. 
 
-Right now versions for Mac (`darwin`) and Windows (`win32-x64`) are available. If you need a version not yet supported, please [contact us](https://www.karatelabs.io/contact-us).
+> [!NOTE]  
+> A native installer is on the [roadmap](https://github.com/karatelabs/xplorer/wiki/Features#install). If you need a version not yet supported or face issues, please [raise an ticket](https://github.com/karatelabs/xplorer/issues) or [contact us](https://www.karatelabs.io/contact-us).
 
 Extract the ZIP into a directory of your choice. Then, depending on whether you are on Windows or Mac, follow the instructions below.
 
-By default the web-app starts on port 8090. You can go to this URL to start using Karate Xplorer: [http://localhost:8090](http://localhost:8090).
-
-## Windows
-* Directly click and open `start.bat`
-* Windows may show a warning message, but accept the error and proceed.
-
-If the application does not start because port 8090 is in use, you can change the port by passing a number as a command-line argument. For example:
-* Open a `cmd` window
-* change directory to `karate-xplorer`
-* enter this command to use port 9000: **`start 9000`** 
-
-## Mac
-* Open a terminal in the `karate-xplorer` folder and run **`./start`**
-* If you get a warning, re-try after [running this](https://apple.stackexchange.com/a/202172) (one-time only): **`xattr -dr com.apple.quarantine jre/bin/java`**
-
-If the application does not start because port 8090 is in use, you can change the port by passing a number as a command-line argument. For example:
-* **`./start 9000`**
+| Windows | Linux / Mac |
+| ------- | ----------- |
+| * Directly click and open `start.bat` | * First time (after un-zip) open a **Terminal** in the `karate-xplorer` folder and run **`./start`** |
+| * Windows may show a warning message, but accept the error and proceed | * Once you have used a new ZIP package, clicking directly on the file called **`./start`** will work |
 
 # Demo Samples
 
