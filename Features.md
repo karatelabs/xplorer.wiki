@@ -12,6 +12,7 @@
 | Testing | | You will be able to write simple and complex assertions powered by Karate's powerful [`match`](https://github.com/karatelabs/karate#match) operator. While Karate Xplorer is focused on exploring and visualizing API flows, it is a great starting point to learn test-automation. You will be also able to export an Xplorer flow into a working Karate test |
 | Before / After Scripts | :white_check_mark: | You can run JS expressions before and after each HTTP call. This is useful to save variables and data needed for subsequent calls |
 | Team Collaboration | :white_check_mark: | Each sequence or API "flow" is saved to the file-system. You will be able to save the folder structure in Git or any backup system of your choice. The data is plain-text and Git can be used to collaborate and share API calling data with a wide, distributed team. While you may not have the best "diff" experience because of the JSON format, this is sufficient for team collaboration. |
+| Built in Auth | | The existing scripting support should suffice, but support for common schemes such as OAuth and JWT would be good to have |
 | Looping | | Simple looping over JSON arrays that have come from previous responses or scripting.
 | Advanced Scripting | | Utilities to read and write from files (e.g. CSV), needed for making data-driven API requests and saving results |
 
@@ -33,7 +34,7 @@
 | Re-use JSON | :white_check_mark: | You can save JSON as a variable and re-use it in subsequent calls |
 | Modify JSON | :white_check_mark: | At any time you can mutate a JSON using JS to make it ready for subsequent calls and create complex and dynamic sequences that way |
 | Business Friendly | :white_check_mark: | Karate Xplorer shows JSON responses in a human-friendly format (unique to Xplorer) that is ideal for demoing API calls to non-technical stakeholders. API product owners will be able to demo APIs to the business or end-users and customers. You also have the option to view the "raw" JSON |
-| XML Support |  | Support for XML syntax coloring and XPath expressions for scripting and assertions
+| XML Support |  | Support for XML syntax coloring and XPath expressions for scripting and assertions. Some teams have expressed interest in using Xplorer for legacy SOAP and XML end points |
 
 ## Import / Export
 | Capability | Implemented | Comment |
