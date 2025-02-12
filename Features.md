@@ -9,12 +9,15 @@
 | Local First | :white_check_mark: | The application runs locally - which means that all your data is secure, you can test APIs that run on `localhost` or within your network, and you won't be blocked by [CORS restrictions](https://stackoverflow.com/a/10892392/143475).
 | API Chaining | :white_check_mark: | Any number of APIs can be called in a "sequence". Unlike other tools, you can view the whole sequence on one page. You can save variables and chain response data into the next request. Header manipulation (e.g. for auth) can be done using JS functions |
 | Environment Switching | :white_check_mark: | You will be able to define variables that are different for different environments, for e.g. "staging", "e2e" etc. This is useful to manage URLs and secrets |
-| Testing | | You will be able to write simple and complex assertions powered by Karate's powerful [`match`](https://github.com/karatelabs/karate#match) operator. While Karate Xplorer is focused on exploring and visualizing API flows, it is a great starting point to learn test-automation. You will be also able to export an Xplorer flow into a working Karate test |
-| Before / After Scripts | :white_check_mark: | You can run JS expressions before and after each HTTP call. This is useful to save variables and data needed for subsequent calls |
+| JSON Support | :white_check_mark: | JSON support is built-in natively. You can create JSON variables directly or by extracting parts of the response |
+| Before / After Scripts | :white_check_mark: | You can run JavaScript expressions before and after each HTTP call. This is useful to save variables and data needed for subsequent calls. JavaScript is ideal for extracting data from JSON responses and manipulating requests. |
 | Team Collaboration | :white_check_mark: | Each sequence or API "flow" is saved to the file-system. You will be able to save the folder structure in Git or any backup system of your choice. The data is plain-text and Git can be used to collaborate and share API calling data with a wide, distributed team. While you may not have the best "diff" experience because of the JSON format, this is sufficient for team collaboration. |
-| Built in Auth | | The existing scripting support should suffice, but support for common schemes such as OAuth and JWT would be good to have |
+| Built in Auth | | The existing scripting support is more than capable, but support for common schemes such as OAuth and JWT would be good to have |
+| File Upload / Multipart | | Ability to reference local files or create data on-the-fly for upload use-cases |
 | Looping | | Simple looping over JSON arrays that have come from previous responses or scripting.
 | Advanced Scripting | | Utilities to read and write from files (e.g. CSV), needed for making data-driven API requests and saving results |
+| XML Support |  | Support for XML syntax coloring and XPath expressions for scripting and assertions. Some teams have expressed interest in using Xplorer for legacy SOAP and XML end points. If you need this expedited, [open an issue](https://github.com/karatelabs/xplorer/issues) or [reach out directly](https://karatelabs.io/contact-us). |
+| Testing | | You will be able to write simple and complex assertions powered by Karate's powerful [`match`](https://github.com/karatelabs/karate#match) operator. While Karate Xplorer is focused on exploring and visualizing API flows, it is a great starting point to learn test-automation. You will be also able to export an Xplorer flow into a working Karate test |
 
 ## User Experience
 
@@ -34,7 +37,6 @@
 | Re-use JSON | :white_check_mark: | You can save JSON as a variable and re-use it in subsequent calls |
 | Modify JSON | :white_check_mark: | At any time you can mutate a JSON using JS to make it ready for subsequent calls and create complex and dynamic sequences that way |
 | Business Friendly | :white_check_mark: | Karate Xplorer shows JSON responses in a human-friendly format (unique to Xplorer) that is ideal for demoing API calls to non-technical stakeholders. API product owners will be able to demo APIs to the business or end-users and customers. You also have the option to view the "raw" JSON |
-| XML Support |  | Support for XML syntax coloring and XPath expressions for scripting and assertions. Some teams have expressed interest in using Xplorer for legacy SOAP and XML end points |
 
 ## Import / Export
 | Capability | Implemented | Comment |
@@ -54,7 +56,7 @@
 | ---------- | ----------- | ------- |
 | Local Install | :white_check_mark: | You install and run the application locally. No data needs to be saved in the cloud or outside your firewall. A local install is needed to be able to test APIs running on `localhost` or within your private network. |
 | Simple Install | :white_check_mark: | Karate Xplorer is packaged as a ZIP install to make it easy for adding to any machine and it is cross-platform (Windows, Mac, Linux). You don't need Visual Studio Code and business-users who are not comfortable with an IDE can easily use it |
-| Native Installer | | We are starting out with a ZIP install. Based on initial feedback, this is actually simpler for most teams, as you don't need admin rights. The downside is that you need to use the console or terminal in some cases. If you want an MSI file (Windows) or DMG (Mac) [let us know](https://github.com/karatelabs/xplorer/issues). |
+| Native Installer | | We are starting out with a ZIP install. Based on initial feedback, this is actually simpler for most teams, as you don't need admin rights. The downside is that you need to use the console or terminal in some cases. If you want an MSI file (Windows) or DMG (Mac) [open an issue](https://github.com/karatelabs/xplorer/issues) or [reach out directly](https://karatelabs.io/contact-us). |
 | Update Mechanism | | Automatic detection, download of updates is planned in a future release |
 
 
