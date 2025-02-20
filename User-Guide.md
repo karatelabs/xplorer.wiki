@@ -189,15 +189,12 @@ Karate Xplorer sequence files have to have the **`.kxp`** extension.
 
 This is a tab in the right panel which can be opened via the menu [Options > Show Configuration]. Click on the [Open File] button to import any valid file.
 
-> [!NOTE]
-> Support for OpenAPI, Swagger, cURL and HAR files is coming soon
-
 <img height="600" alt="image" src="https://github.com/user-attachments/assets/04e3fb27-fab4-4c1e-a182-2b703fb2f170">
 
 <div>&nbsp;</div>
 
-Once imported you can click on each row-item of the API data imported and add it to your Xplorer sequence.
+Once imported you can click on each row-item of the API data imported and add it to your Xplorer sequence. You also have the option to directly export as a Karate test script without going through Xplorer. This is convenient for teams e.g. migrating from Postman or other HTTP clients.
 
 # Export
 
-Coming soon.
+You can use the `Export` tab to export the Xplorer sequence you are working on as a Karate test. This is a great way for business-users to hand off flows to the development team for formal test-automation in CI/CD. You can now get the capabilities of [HTML reports](https://github.com/karatelabs/karate#test-reports) and [performance testing](https://github.com/karatelabs/karate/tree/master/karate-gatling).
