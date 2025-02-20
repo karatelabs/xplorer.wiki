@@ -116,6 +116,12 @@ Use the action type `Set Config` for the behavior settings. Make sure you hit `S
 
 <img width="450" alt="image" src="https://github.com/user-attachments/assets/6658ba60-afc3-4d34-993a-1f546a4ae6e9" />
 
+# Built In Functions
+
+A set of built-in functions are designed for common needs such as generating UUIDs or for date and time manipulations.
+
+You can find a reference here: [Built In Functions](https://github.com/karatelabs/xplorer/wiki/Built-In-Functions).
+
 # JSON Manipulation
 
 Here we are updating JSON by evaluating an expression. We change one value within the `booking` payload in the `Before` section.
