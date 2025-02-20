@@ -193,7 +193,7 @@ This is a tab in the right panel which can be opened via the menu [Options > Sho
 
 <div>&nbsp;</div>
 
-Once imported you can click on each row-item of the API data imported and add it to your Xplorer sequence. You also have the option to directly export as a Karate test script without going through Xplorer. This is convenient for teams e.g. migrating from Postman or other HTTP clients.
+Once imported you can click on each row-item of the API data imported and add it to your Xplorer sequence. You also have the option to directly export as a Karate test script without going through Xplorer. This is convenient for teams e.g. migrating from Postman or other HTTP clients. Watch the last part of this short video for a preview: [Xplorer Highlights](https://youtu.be/3u0i-vdD0mg?si=dtCA2eo9u8gdDVbJ).
 
 # Export
 
