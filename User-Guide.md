@@ -150,19 +150,17 @@ Here is an example of changing the `totalPrice` using the `bookingPrice` variabl
 
 # Global Variables
 
-You can add multiple variables that will be initialized at the start of a run. The `_url` is a "special" [config variable](https://github.com/karatelabs/xplorer/wiki/Config-Variables) that will be used as a "default" if no URL is provided for an individual call. 
+You can add multiple variables that will be initialized at the start of a run. The term `xp.url` is a "special" [config variable](https://github.com/karatelabs/xplorer/wiki/Config-Variables) that will be used as a "default" if no URL is provided for an individual call. 
 
-You can mix and match for convenience. For example you can change the URL for one single request, experiment with it and then change it back (or have it empty). You can also have a `_url` defined as an [Environment Variable](#environment-switching) as shown in the next example.
+You can mix and match for convenience. For example you can change the URL for one single request, experiment with it and then change it back (or have it empty). You can also have `xp.url` defined as an [Environment Variable](#environment-switching) as shown in the next example.
+
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/dd332d2d-1bf0-4091-bc3c-62da688ce229" />
 
 <div>&nbsp;</div>
-
-<img height="280" alt="image" src="https://github.com/user-attachments/assets/f8822a32-4ff6-494b-ba7b-b99a66966cb0">
 
 The example below shows how we can also set the data-type. Here, `bookingPrice` is expressed as a number by using round-brackets. You do the same for boolean values.
 
-<div>&nbsp;</div>
-
-<img height="300" alt="image" src="https://github.com/user-attachments/assets/4e65d407-e51a-478c-8a60-6659336279ca" />
+<img height="350" alt="image" src="https://github.com/user-attachments/assets/427d783f-9e78-4767-9125-b39b0e934a75" />
 
 And in the rare case where you want to set a value to null, use: `(null)`.
 
