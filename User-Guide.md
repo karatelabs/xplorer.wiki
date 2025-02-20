@@ -76,7 +76,7 @@ Chaining can be done by directly referring to specific parts of the previous res
 
 For example, here we use a value from the previous response as a path parameter. The placeholder-substitution system uses the "dollar" and "curly braces" convention, for example: `${foo}`
 
-<img height="200" alt="image" src="https://github.com/user-attachments/assets/b254c19b-a362-4f60-8a5f-0629c3965b92">
+<img height="250" alt="image" src="https://github.com/user-attachments/assets/b254c19b-a362-4f60-8a5f-0629c3965b92">
 
 # Placeholders
 
@@ -172,7 +172,7 @@ Coming Soon
 
 You can manage all environments in one view.
 
-<img height="300" alt="image" src="https://github.com/user-attachments/assets/0dfc362e-066e-40e2-9554-7ec5d40e2051">
+<img height="350" alt="image" src="https://github.com/user-attachments/assets/c0b89a26-e95e-4380-b00b-53c4a9ff8d48" />
 
 <div>&nbsp;</div>
 
