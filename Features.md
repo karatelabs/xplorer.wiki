@@ -57,6 +57,6 @@
 | Local Install | :white_check_mark: | You install and run the application locally. No data needs to be saved in the cloud or outside your firewall. A local install is needed to be able to test APIs running on `localhost` or within your private network. |
 | Simple Install | :white_check_mark: | Karate Xplorer is packaged as a ZIP install to make it easy for adding to any machine and it is cross-platform (Windows, Mac, Linux). You don't need Visual Studio Code and business-users who are not comfortable with an IDE can easily use it |
 | Native Installer | | We are starting out with a ZIP install. Based on initial feedback, this is actually simpler for most teams, as you don't need admin rights. The downside is that you need to use the console or terminal in some cases. If you want an MSI file (Windows) or DMG (Mac) [open an issue](https://github.com/karatelabs/xplorer/issues) or [reach out directly](https://karatelabs.io/contact-us). |
-| Update Mechanism | | Automatic detection, download of updates is planned in a future release |
+| Update Mechanism | | Automatic detection, download of updates is planned in a future release (subscription only). |
 
 
