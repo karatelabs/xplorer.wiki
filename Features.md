@@ -27,7 +27,7 @@
 | Label API calls | :white_check_mark: | Each call in a sequence can be given a friendly name that is clearly visible in the UI. This is very useful for helping others in your team understand the business context of your API sequence |
 | Input Switching | :white_check_mark: | When you need to keep switching between some values for request data, and switching environments is too "heavy weight", you can do this by introducing a `Variable`. Keep the right pane open and you can re-run requests quickly after changing it |
 | Request and Response side-by-side | :white_check_mark: | Other tools show you only the response-body and response-headers, but it is important to see the actual request made also. Karate Xplorer is designed to show you both, side-by-side. This also has the benefit of serving as API documentation |
-| Mask Secrets | | Any variables marked as "secret" should be masked in the UI and even in the HTTP requests and responses shown on screen or rendered in any report or log |
+| Mask Secrets | :white_check_mark: | Any variables marked as "secret" should be masked in the UI and even in the HTTP requests and responses shown on screen or rendered in any report or log |
 | Custom Doc / Visualization | | For some complex APIs it makes sense to re-format the JSON into a user-friendly view, for example by removing un-necessary data and formatting the core data into an HTML table. This is a great way to add rich documentation to the API sequence. This documentation is dynamic and can refer to variables or requests and responses |
 | Readable Flows | :white_check_mark: | Unlike other tools, the Karate Xplorer UI is designed so that you can see all calls within your sequence at the same time. You can expand or collapse each row for convenience. What this means is that your sequences are much more readable and presentable to non-technical stakeholders |
 | Assertion Builder | | A no-code option to build assertions from a real response |
@@ -42,13 +42,13 @@
 | Capability | Implemented | Comment |
 | ---------- | ----------- | ------- |
 | Postman Import | :white_check_mark: | Even large nested collections are supported and you can choose which calls to bring in to Xplorer |
-| Postman Script (Tests) Import |  |  |
-| OpenAPI Import |  |  |
-| Swagger Import |  |  |
-| cURL Import |  |  |
-| HAR Import  |  |  |
-| Export cURL | | You may want to share API call data to developers and for other tools |
-| Export Karate Test | | When you want to turn your sequences into formal test-automation that can run in parallel and in CI / CD, you have the option to export your Xplorer scripts into [Karate `*.feature` files](https://github.com/karatelabs/karate#script-structure). This is how you can scale from exploratory-testing to full-fledged test-automation. |
+| Postman Script (Tests) Import | :white_check_mark: |  |
+| OpenAPI Import | :white_check_mark: |  |
+| Swagger Import | :white_check_mark: |  |
+| cURL Import | :white_check_mark: |  |
+| HAR Import  | :white_check_mark: |  |
+| Export cURL | :white_check_mark: | You may want to share API call data to developers and for other tools |
+| Export Karate Test | :white_check_mark: | When you want to turn your sequences into formal test-automation that can run in parallel and in CI / CD, you have the option to export your Xplorer scripts into [Karate `*.feature` files](https://github.com/karatelabs/karate#script-structure). This is how you can scale from exploratory-testing to full-fledged test-automation. |
 | Export HTML | | You will be able to export a sequence execution as plain HTML. The entire runtime of the session including your custom documentation, requests and responses can be saved and shared with project stakeholders |
 
 ## Install
