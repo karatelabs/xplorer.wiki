@@ -104,17 +104,17 @@ For example you can use the `After` section to evaluate expressions. These are s
 
 <img height="250" alt="image" src="https://github.com/user-attachments/assets/3ff7d3b7-4d67-44e0-b3e3-1665991130d5">
 
-The `Before` and `After` "action" phase can also be used to "configure" key behavior of the HTTP client. A very common need is to set all (future) headers to include an `Authorization` token. Here is one way to do it where we grab a property called `access_token` out of the response.
+The `Before` and `After` "action" phase can also be used to [configure key behavior](#global-variables) of the HTTP client. A very common need is to set all (future) headers to include an `Authorization` token. Here is one way to do it where we grab a property called `access_token` out of the response.
 
 > Values entered in `Before` and `After` expressions are pure JS expressions and don't need round-brackets or placeholders.
 
 The next line then sets up all future headers to include `{ Authorization: 'Bearer ' + token }` which is a simple JavaScript expression with string-concatenation.
 
-<img width="450" alt="image" src="https://github.com/user-attachments/assets/cd7536aa-542d-46ea-a5a6-8048ec92f8ca" />
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/cd7536aa-542d-46ea-a5a6-8048ec92f8ca" />
 
 Use the action type `Set Config` for the behavior settings. Make sure you hit `Save` after any changes.
 
-<img width="450" alt="image" src="https://github.com/user-attachments/assets/6658ba60-afc3-4d34-993a-1f546a4ae6e9" />
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/6658ba60-afc3-4d34-993a-1f546a4ae6e9" />
 
 # Built In Functions
 
