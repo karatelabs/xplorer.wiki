@@ -2,7 +2,7 @@
 
 <div>&nbsp;</div>
 
-**Xplorer** makes calling HTTP APIs easy and fun - and you can chain multiple calls to tell a story. [Watch Video](https://youtu.be/PWfQtFzGSXI?si=uCEn6gtxRhUdmGYA)
+**Xplorer** makes calling HTTP APIs easy and fun - and you can chain multiple calls to tell a story. [Watch Video 1](https://youtu.be/PWfQtFzGSXI?si=uCEn6gtxRhUdmGYA) | [Watch Video 2](https://youtu.be/3u0i-vdD0mg?si=nGTwAJwP9PzI-ekj).
 
 One of the highlights is how you can view JSON as an easy-to-read grid. Xplorer is a great way to show-off what your APIs can do to business users. You can also view payloads as raw-text, with syntax-coloring. 
 
@@ -103,6 +103,18 @@ You can "save" data that persists for the whole sequence. This is commonly neede
 For example you can use the `After` section to evaluate expressions. These are small snippets of simple JavaScript. Here we save `id` and `booking` for future reference. Note that the `booking` comes from the `request` ! This avoids the need for extensive cut-and-paste and can save you a lot of time.
 
 <img height="250" alt="image" src="https://github.com/user-attachments/assets/3ff7d3b7-4d67-44e0-b3e3-1665991130d5">
+
+The `Before` and `After` "action" phase can also be used to "configure" key behavior of the HTTP client. A very common need is to set all (future) headers to include an `Authorization` token. Here is one way to do it where we grab a property called `access_token` out of the response.
+
+> Values entered in `Before` and `After` expressions are pure JS expressions and don't need round-brackets or placeholders.
+
+The next line then sets up all future headers to include `{ Authorization: 'Bearer ' + token }` which is a simple JavaScript expression with string-concatenation.
+
+<img width="450" alt="image" src="https://github.com/user-attachments/assets/cd7536aa-542d-46ea-a5a6-8048ec92f8ca" />
+
+Use the action type `Set Config` for the behavior settings. Make sure you hit `Save` after any changes.
+
+<img width="450" alt="image" src="https://github.com/user-attachments/assets/6658ba60-afc3-4d34-993a-1f546a4ae6e9" />
 
 # JSON Manipulation
 
