@@ -120,7 +120,7 @@ Use the action type `Set Config` for the behavior settings. Make sure you hit `S
 
 A set of built-in functions are designed for common needs such as generating UUIDs or for date and time manipulations.
 
-You can find a reference here: [Built In Functions](https://github.com/karatelabs/xplorer/wiki/Built-In-Functions).
+You can find a reference guide here: [Built In Functions](https://github.com/karatelabs/xplorer/wiki/Built-In-Functions).
 
 # JSON Manipulation
 
