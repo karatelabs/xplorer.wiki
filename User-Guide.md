@@ -166,7 +166,7 @@ And in the rare case where you want to set a value to null, use: `(null)`.
 
 # JS Functions
 
-Coming Soon
+[Variables](#global-variables) or anything set up dynamically using [`Before` and `After` actions](#advanced-scripting) can be any kind of JavaScript variable. That means strings, numbers, booleans, JS Objects, JS Arrays and even JS functions. Even the arrow notation is supported, which can keep concise the setting up of sophisticated dynamic behavior.
  
 # Environment Switching
 
