@@ -210,3 +210,5 @@ You can re-format the response JSON (or any variable in scope) using a simple HT
 See it in action below. Note how you can flatten a nested structure using path expressions if needed, see the use of `company.name` below.
 
 <img height="400" alt="image" src="https://github.com/user-attachments/assets/9b3cd503-2472-46b9-9e41-4d59c559c00d" />
+
+Refer to the built-in demo samples, that even show rendering of images. For a quick intro to the templating system, refer [HTML Templating](https://github.com/karatelabs/xplorer/wiki/HTML-Templating).
