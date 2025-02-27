@@ -202,3 +202,11 @@ Once imported you can click on each row-item of the API data imported and add it
 # Export
 
 You can use the `Export` tab to export the Xplorer sequence you are working on as a Karate test. This is a great way for business-users to hand off flows to the development team for formal test-automation in CI/CD. You can now get the capabilities of [HTML reports](https://github.com/karatelabs/karate#test-reports) and [performance testing](https://github.com/karatelabs/karate/tree/master/karate-gatling).
+
+# Output HTML
+
+You can re-format the response JSON (or any variable in scope) using a simple HTML templating system built-in to Xplorer. This is useful especially when dealing with JSON arrays. In fact there is an action specifically focused on rendering a JSON array into an HTML table.
+
+See it in action below. Note how you can flatten a nested structure using path expressions if needed, see the use of `company.name` below.
+
+<img height="400" alt="image" src="https://github.com/user-attachments/assets/9b3cd503-2472-46b9-9e41-4d59c559c00d" />
