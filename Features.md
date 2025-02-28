@@ -48,7 +48,7 @@
 | Swagger Import | :white_check_mark: |  |
 | cURL Import | :white_check_mark: |  |
 | HAR Import  | :white_check_mark: |  |
-| Export cURL | :white_check_mark: | You may want to share API call data to developers and for other tools |
+| Export cURL |  | You may want to share API call data to developers and for other tools |
 | Export Karate Test | :white_check_mark: | When you want to turn your sequences into formal test-automation that can run in parallel and in CI / CD, you have the option to export your Xplorer scripts into [Karate `*.feature` files](https://github.com/karatelabs/karate#script-structure). This is how you can scale from exploratory-testing to full-fledged test-automation. |
 | Export HTML | | You will be able to export a sequence execution as plain HTML. The entire runtime of the session including your custom documentation, requests and responses can be saved and shared with project stakeholders |
 
