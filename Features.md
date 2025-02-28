@@ -37,6 +37,7 @@
 | Re-use JSON | :white_check_mark: | You can save JSON as a variable and re-use it in subsequent calls |
 | Modify JSON | :white_check_mark: | At any time you can mutate a JSON using JS to make it ready for subsequent calls and create complex and dynamic sequences that way |
 | Business Friendly | :white_check_mark: | Karate Xplorer shows JSON responses in a human-friendly format (unique to Xplorer) that is ideal for demoing API calls to non-technical stakeholders. API product owners will be able to demo APIs to the business or end-users and customers. You also have the option to view the "raw" JSON |
+| Save Preferences | | Local preferences should be save-able and should persist across upgrades and re-installs of the application |
 
 ## Import / Export
 | Capability | Implemented | Comment |
