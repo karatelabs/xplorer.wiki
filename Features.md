@@ -9,9 +9,11 @@
 | Local First | :white_check_mark: | The application runs locally - which means that all your data is secure, you can test APIs that run on `localhost` or within your network, and you won't be blocked by [CORS restrictions](https://stackoverflow.com/a/10892392/143475).
 | API Chaining | :white_check_mark: | Any number of APIs can be called in a "sequence". Unlike other tools, you can view the whole sequence on one page. You can save variables and chain response data into the next request. Header manipulation (e.g. for auth) can be done using JS functions |
 | Environment Switching | :white_check_mark: | You will be able to define variables that are different for different environments, for e.g. "staging", "e2e" etc. This is useful to manage URLs and secrets |
+| De-coupled Secrets | | For security reasons, environment variables that contain sensitive values or secrets should be de-coupled from the main Xplorer project file. This avoids secrets leaking into version control or GitHub and also allows teams to safely share Xplorer files. Another need for this de-coupling is so that multiple Xplorer files within a project folder can re-use the same environment variables set-up. |
 | JSON Support | :white_check_mark: | JSON support is built-in natively. You can create JSON variables directly or by extracting parts of the response |
 | Before / After Scripts | :white_check_mark: | You can run JavaScript expressions before and after each HTTP call. This is useful to save variables and data needed for subsequent calls. JavaScript is ideal for extracting data from JSON responses and manipulating requests. |
 | Team Collaboration | :white_check_mark: | Each sequence or API "flow" is saved to the file-system. You will be able to save the folder structure in Git or any backup system of your choice. The data is plain-text and Git can be used to collaborate and share API calling data with a wide, distributed team. While you may not have the best "diff" experience because of the JSON format, this is sufficient for team collaboration. |
+| Folder Structure | | Teams typically like to manage API flows under a tree structure that maps to the business-domain or API end-point / paths. Xplorer will support a local-first approach, where artifacts are on the local-file system, and a directory structure is the source of truth |
 | Built in Auth | | The existing scripting support is more than capable, but support for common schemes such as OAuth and JWT would be good to have |
 | File Upload / Multipart | | Ability to reference local files or create data on-the-fly for upload use-cases |
 | Looping | | Simple looping over JSON arrays that have come from previous responses or scripting.
@@ -38,6 +40,8 @@
 | Modify JSON | :white_check_mark: | At any time you can mutate a JSON using JS to make it ready for subsequent calls and create complex and dynamic sequences that way |
 | Business Friendly | :white_check_mark: | Karate Xplorer shows JSON responses in a human-friendly format (unique to Xplorer) that is ideal for demoing API calls to non-technical stakeholders. API product owners will be able to demo APIs to the business or end-users and customers. You also have the option to view the "raw" JSON |
 | Save Preferences | | Local preferences should be save-able and should persist across upgrades and re-installs of the application. A high priority requirement is to show "Recent Files" |
+| File Associations | | As a native desktop application, it should open compatible files directly when a user double-clicks on them |
+| Drag and Drop | | The user should be able to drag and drop files to open or import |
 
 ## Import / Export
 | Capability | Implemented | Comment |
