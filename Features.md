@@ -48,6 +48,7 @@
 | ---------- | ----------- | ------- |
 | Postman Import | :white_check_mark: | Even large nested collections are supported and you can choose which calls to bring in to Xplorer |
 | Postman Script (Tests) Import | :white_check_mark: | Depending on the complexity of JavaScript used, this may not be 100%. Most of the frequently used Postman assertions are handled. We can work with you to improve this support, [contact us](https://karatelabs.io/contact-us). |
+| Postman Environments Import | | Teams have asked for a way to make it easier to import Postman enviroments, so as to reduce the number of steps needs to import and then be able to run in Xplorer |
 | OpenAPI Import | :white_check_mark: |  |
 | Swagger Import | :white_check_mark: |  |
 | cURL Import | :white_check_mark: |  |
