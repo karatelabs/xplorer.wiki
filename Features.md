@@ -39,6 +39,8 @@
 | Re-use JSON | :white_check_mark: | You can save JSON as a variable and re-use it in subsequent calls |
 | Modify JSON | :white_check_mark: | At any time you can mutate a JSON using JS to make it ready for subsequent calls and create complex and dynamic sequences that way |
 | Business Friendly | :white_check_mark: | Karate Xplorer shows JSON responses in a human-friendly format (unique to Xplorer) that is ideal for demoing API calls to non-technical stakeholders. API product owners will be able to demo APIs to the business or end-users and customers. You also have the option to view the "raw" JSON |
+| JSON text search | :white_check_mark: | CTRL+F or bringing up the search bar within a JSON grid allows you to search, highlight and zoom-in on parts of the payload you are interested in |
+| JSON path search | | Allow user to type in JSON-path expressions and filter / highlight results in the JSON grid |
 | Save Preferences | | Local preferences should be save-able and should persist across upgrades and re-installs of the application. A high priority requirement is to show "Recent Files" |
 | File Associations | | As a native desktop application, it should open compatible files directly when a user double-clicks on them |
 | Drag and Drop | | The user should be able to drag and drop files to open or import |
