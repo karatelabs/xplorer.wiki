@@ -44,6 +44,7 @@
 | Save Preferences | | Local preferences should be save-able and should persist across upgrades and re-installs of the application. A high priority requirement is to show "Recent Files" |
 | File Associations | | As a native desktop application, it should open compatible files directly when a user double-clicks on them |
 | Drag and Drop | | The user should be able to drag and drop files to open or import |
+| LLM integration | | The user can connect any LLM that supports the [MCP](https://modelcontextprotocol.io/introduction) and use natural language to work with all Xplorer capabilities |
 
 ## Import / Export
 | Capability | Implemented | Comment |
@@ -58,6 +59,7 @@
 | Export cURL |  | You may want to share API call data to developers and for other tools |
 | Export Karate Test | :white_check_mark: | When you want to turn your sequences into formal test-automation that can run in parallel and in CI / CD, you have the option to export your Xplorer scripts into [Karate `*.feature` files](https://github.com/karatelabs/karate#script-structure). This is how you can scale from exploratory-testing to full-fledged test-automation. |
 | Export HTML | | You will be able to export a sequence execution as plain HTML. The entire runtime of the session including your custom documentation, requests and responses can be saved and shared with project stakeholders |
+| Record API Calls | | Xplorer will be able to launch a Chrome browser instance and listen to all HTTP traffic. This can be used (assisted by AI) to generate and refine API flows |
 
 ## Install
 | Capability | Implemented | Comment |
