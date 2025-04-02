@@ -30,6 +30,8 @@ And with a [built-in MCP server](https://github.com/karatelabs/xplorer/wiki/MCP)
 * Save all data locally
 * Easily install and run locally
 * Call APIs on local-host or within your firewall
+* Unlock your OpenAPI or Swagger specifications
+* Use as an MCP server and let AI do the work
 
 </td>
 <td>
