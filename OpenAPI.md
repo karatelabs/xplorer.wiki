@@ -12,10 +12,12 @@ Now you can choose a path+method combination to inspect. With a very few clicks,
 
 <p>&nbsp;</p>
 
-If your spec is rich with examples, you can select one of them to use directly.
+If your spec is rich with examples, you can select one of them to use directly by `Add to Preview`.
 
 <img height="200" alt="image" src="https://github.com/user-attachments/assets/d80bcdac-88b9-4e45-b3d8-26080eab4289" />
 
 <p>&nbsp;</p>
 
 You can even select a single schema element and insert the example only for that if available.
+
+<img height="400" alt="image" src="https://github.com/user-attachments/assets/2ef638b9-f702-4d6d-a9bb-e6a07da97042" />
