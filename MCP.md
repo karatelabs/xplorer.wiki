@@ -1,4 +1,4 @@
-Xplorer embeds an [MCP server](https://github.com/modelcontextprotocol) for ease of use and is easy to integrate with [any LLM or IDE that can talk to MCP servers](https://modelcontextprotocol.io/clients).
+Xplorer embeds an [MCP server](https://github.com/modelcontextprotocol) for ease of use and is easy to integrate with [any LLM or IDE that can talk to MCP servers](https://modelcontextprotocol.io/clients). This means that you are in control over your data or in other words, you "Bring Your Own LLM", so even a local LLM or the one approved for use for your organization will work, if it supports MCP.
 
 The following core capabilities are exposed:
 * `xplorer_script` - let an LLM remote control Xplorer and do the hard work of creating chained flows with variables and dynamic requests
