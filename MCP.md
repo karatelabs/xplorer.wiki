@@ -10,7 +10,7 @@ When you combine all the four above, you can get some very useful results. For e
 
 * upload a requirements document, make a logical sequence of HTTP calls and add them to Xplorer
 * refer to an OpenAPI specification and ask the LLM to create HTTP calls and add them to Xplorer
-* create a mock-server that replicates some functionality of an existing API
+* create a mock-server that replicates some functionality of an existing API [see video](https://youtu.be/Y7-LAvjZyC4)
 * make sure that authentication, and setting variables and dynamic request parameters works in Xplorer
 * ask the LLM to explain the sequence currently open in Xplorer
 
