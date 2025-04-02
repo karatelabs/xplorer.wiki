@@ -10,6 +10,8 @@ Both `Request` and `Response` are shown side by side for convenience. You can ad
 
 The application runs locally - which means that all your data is secure, you can test APIs that run on `localhost` or within your network, and you won't be blocked by [CORS restrictions](https://stackoverflow.com/a/10892392/143475).
 
+And with a [built-in MCP server](https://github.com/karatelabs/xplorer/wiki/MCP), you can use your LLM or IDE of choice to remote-control Xplorer, and make the business of calling APIs even easier.
+
 **Here is a summary of features:**
 
 <table>
