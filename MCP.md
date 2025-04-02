@@ -1,8 +1,5 @@
 Xplorer embeds an [MCP server](https://github.com/modelcontextprotocol) for ease of use and is easy to integrate with [any LLM or IDE that can talk to MCP servers](https://modelcontextprotocol.io/clients).
 
-> [!NOTE]
-> Starting the MCP server requires a paid subscription.
-
 The following core capabilities are exposed:
 * `xplorer_script` - let an LLM remote control Xplorer and do the hard work of creating chained flows with variables and dynamic requests
 * `http_client` - a scriptable HTTP client that allows the LLM to make calls and re-try input parameters until they work.
@@ -17,3 +14,48 @@ When you combine all the four above, you can get some very useful results. For e
 * make sure that authentication, and setting variables and dynamic request parameters works in Xplorer
 * ask the LLM to explain the sequence currently open in Xplorer
 
+# Starting
+
+> [!NOTE]
+> Starting the MCP server requires a paid subscription.
+
+<img height="400" alt="image" src="https://github.com/user-attachments/assets/7492f349-1db1-4913-a395-98335177da4d" />
+
+Head over to the `MCP` tab and click the start button. After that you can copy the JSON snippet and add it to your MCP host configuration.
+
+If there are other MCP servers, make sure that you add the comma if needed before `"karate-xplorer"`.
+
+The screenshot shown an example for MacOS. On Windows it should look something like this:
+
+```json
+{
+  "mcpServers": {
+    "karate-xplorer": {
+      "command": "C:/Program Files/Xplorer/xp.exe",
+      "args": [		
+        "mcp",
+        "-p=8500"
+      ]
+    }
+  }
+}
+```
+
+After starting, you should see the button change to green with the option to stop the server.
+
+<img height="350" alt="image" src="https://github.com/user-attachments/assets/487893c0-058f-4fc1-a912-98e8a3856360" />
+
+# Technical Notes
+
+The command is in the form `xp mcp -p=8500`
+
+* The `xp` or `xp.exe` binary is a command-line application that acts as an STDIO MCP server. SSE will be supported in the future.
+* `mcp` is the CLI sub-command and more options will be available in the future such as MCP proxying, MCP traffic intercepting etc.
+* `-p` or `--port` is not to be confused with MCP SSE. This port is for Xplorer internal websocket communication as shown below. This strategy allows multiple MCP clients to use a single instance of Xplorer. Some LLM clients such as Claude attempt to create more than one STDIO connection.
+
+```
+ ----------+        +----------+               +---------+
+| MCP Host |<------>| xp STDIO |<------------->| Xplorer |
+|          |  STDIO | bridge   |   WebSocket   | server  |
++----------+        +----------+               +---------+
+```
