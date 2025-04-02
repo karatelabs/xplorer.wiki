@@ -48,7 +48,7 @@
 ## AI / MCP
 | Capability | Implemented | Comment |
 | ---------- | ----------- | ------- |
-| MCP Server | :white_check_mark: | The user can connect any LLM that supports the [MCP](https://modelcontextprotocol.io/introduction) and use natural language to [work with all Xplorer capabilities](https://github.com/karatelabs/xplorer/wiki/MCP) |
+| MCP Server | :white_check_mark: | The user can connect any LLM that supports the [Model Context Protocol](https://modelcontextprotocol.io/introduction) standard, and use natural language to [work with all Xplorer capabilities](https://github.com/karatelabs/xplorer/wiki/MCP) |
 | MCP Host   | | We plan to embed the chat-box within Xplorer so you don't have to leave the app. We will also be able to deliver a UX relevant to the task at hand, and embed details about the JSON, HTTP request or render HTML reports where needed.
 
 ## Import / Export
