@@ -40,21 +40,13 @@ The application runs locally - which means that all your data is secure, you can
 </table>
 
 # Installing
-Download the ZIP file corresponding to your OS from the latest from the [Releases Page](https://github.com/karatelabs/xplorer/releases).
+Download the latest installer file corresponding to your OS from [Releases Page](https://github.com/karatelabs/xplorer/releases).
 
 | Windows      | Mac M1 - M4    | Mac Intel     | Linux         |
 | ------------ | -------------- | ------------- | ------------- |
 | win32-x86_64 | macosx-aarch64 | macosx-x86_64 | (contact us)  |
 
-> [!NOTE]  
-> A native installer is on the [roadmap](https://github.com/karatelabs/xplorer/wiki/Features#install). If you face issues or if you want us to add support for your OS, please [raise open a ticket](https://github.com/karatelabs/xplorer/issues) or [contact us](https://www.karatelabs.io/contact-us).
-
-Extract the ZIP into a directory of your choice. Then, depending on whether you are on Windows or Mac, follow the instructions below.
-
-| Windows | Mac / Linux |
-| ------- | ----------- |
-| Directly click and open `start.bat` | Open a **Terminal** in the `karate-xplorer` folder and run **`./start`** |
-| The first time, it may take a minute for the window to appear, so be patient | You can now close the Terminal without issues |
+If you face issues or if you want us to add support for your OS, please [raise open a ticket](https://github.com/karatelabs/xplorer/issues) or [contact us](https://www.karatelabs.io/contact-us).
 
 # Demo Samples
 
