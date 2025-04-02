@@ -25,7 +25,9 @@ Head over to the `MCP` tab and click the start button. After that you can copy t
 
 If there are other MCP servers, make sure that you add the comma if needed before `"karate-xplorer"`.
 
-The screenshot shown an example for MacOS. On Windows it should look something like this:
+The screenshot shows an example for MacOS, where the binary would typically be at: `/Applications/Xplorer.app/Contents/MacOS/xp`
+
+On Windows it should look something like this:
 
 ```json
 {
