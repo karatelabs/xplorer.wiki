@@ -199,6 +199,8 @@ This is a tab in the right panel which can be opened via the menu [Options > Sho
 
 Once imported you can click on each row-item of the API data imported and add it to your Xplorer sequence. You also have the option to directly export as a Karate test script without going through Xplorer. This is convenient for teams e.g. migrating from Postman or other HTTP clients. Watch the last part of this short video for a preview: [Xplorer Highlights](https://youtu.be/3u0i-vdD0mg?si=dtCA2eo9u8gdDVbJ).
 
+Also see the detailed documentation for [OpenAPI and Swagger import](https://github.com/karatelabs/xplorer/wiki/OpenAPI).
+
 # Export
 
 You can use the `Export` tab to export the Xplorer sequence you are working on as a Karate test. This is a great way for business-users to hand off flows to the development team for formal test-automation in CI/CD. You can now get the capabilities of [HTML reports](https://github.com/karatelabs/karate#test-reports) and [performance testing](https://github.com/karatelabs/karate/tree/master/karate-gatling).
