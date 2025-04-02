@@ -44,7 +44,7 @@ And with a [built-in MCP server](https://github.com/karatelabs/xplorer/wiki/MCP)
 </table>
 
 # Installing
-Download the latest installer file corresponding to your OS from [Releases Page](https://github.com/karatelabs/xplorer/releases).
+Download the latest installer file corresponding to your OS from the [Releases Page](https://github.com/karatelabs/xplorer/releases).
 
 | Windows      | Mac M1 - M4    | Mac Intel     | Linux         |
 | ------------ | -------------- | ------------- | ------------- |
