@@ -212,3 +212,8 @@ See it in action below. Note how you can flatten a nested structure using path e
 <div>&nbsp;</div>
 
 Refer to the built-in demo samples, that even show rendering of images. For a quick intro to the templating system, refer [HTML Templating](https://github.com/karatelabs/xplorer/wiki/HTML-Templating). Also refer to this video of a practical use of the HTML Output system, making it easy for business users to understand a given system via APIs without having to depend on developers: [Insurance Domain Example](https://youtu.be/z-R61gex3TE?si=rs5sqOK_8eyUpm-c).
+
+# MCP
+You can use Xplorer as an MCP server. This allows you to create flows quickly using your LLM of choice. You can also tap into advanced features such as mock-server support.
+
+Refer to the [detailed documentation for MCP](https://github.com/karatelabs/xplorer/wiki/MCP).
