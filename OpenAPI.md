@@ -1,0 +1,21 @@
+Xplorer has excellent support for OpenAPI and Swagger specifications. You should be able to make a successful API call in the shortest time possible. If you choose to use the [MCP support](https://github.com/karatelabs/xplorer/wiki/MCP), this can be AI assisted and you can even spin up a mock server.
+
+Hear over to the `Import` tab and you can import from the file-system or a URL.
+
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/8eca5875-ad25-4602-b32e-5c77089c36c1" />
+
+<p>&nbsp;</p>
+
+Now you can choose a path+method combination to inspect. With a very few clicks, you should be able to create a sample JSON and add it to Xplorer using the `Add to Sequence` button.
+
+<img height="900" alt="image" src="https://github.com/user-attachments/assets/01a4aa2b-1e88-4f4d-8bed-8d94f8e0aff2" />
+
+<p>&nbsp;</p>
+
+If your spec is rich with examples, you can select one of them to use directly.
+
+<img height="200" alt="image" src="https://github.com/user-attachments/assets/d80bcdac-88b9-4e45-b3d8-26080eab4289" />
+
+<p>&nbsp;</p>
+
+You can even select a single schema element and insert the example only for that if available.
