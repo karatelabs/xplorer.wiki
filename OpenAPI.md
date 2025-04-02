@@ -1,4 +1,4 @@
-Xplorer has excellent support for OpenAPI and Swagger specifications. You should be able to make a successful API call in the shortest time possible. If you choose to use the [MCP support](https://github.com/karatelabs/xplorer/wiki/MCP), this can be AI assisted and you can even spin up a mock server.
+Xplorer has excellent support for OpenAPI and Swagger specifications. You should be able to make a successful API call in the shortest time possible. If you choose to use the [MCP support](https://github.com/karatelabs/xplorer/wiki/MCP), this can be AI assisted and you can even [spin up a mock server](https://youtu.be/Y7-LAvjZyC4).
 
 Xplorer is a superior alternative to traditional HTML API documentation. You can quickly zoom in to parts of the spec without scrolling and the schema and documentation are shown side by size in a compact view. ([See video](https://youtu.be/pni62T7_DMs))
 
