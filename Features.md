@@ -44,7 +44,7 @@
 | Save Preferences | | Local preferences should be save-able and should persist across upgrades and re-installs of the application. A high priority requirement is to show "Recent Files" |
 | File Associations | | As a native desktop application, it should open compatible files directly when a user double-clicks on them |
 | Drag and Drop | | The user should be able to drag and drop files to open or import |
-| LLM integration | | The user can connect any LLM that supports the [MCP](https://modelcontextprotocol.io/introduction) and use natural language to work with all Xplorer capabilities |
+| LLM integration | :white_check_mark: | The user can connect any LLM that supports the [MCP](https://modelcontextprotocol.io/introduction) and use natural language to work with all Xplorer capabilities |
 
 ## Import / Export
 | Capability | Implemented | Comment |
@@ -52,8 +52,8 @@
 | Postman Import | :white_check_mark: | Even large nested collections are supported and you can choose which calls to bring in to Xplorer |
 | Postman Script (Tests) Import | :white_check_mark: | Depending on the complexity of JavaScript used, this may not be 100%. Most of the frequently used Postman assertions are handled. We can work with you to improve this support, [contact us](https://karatelabs.io/contact-us). |
 | Postman Environments Import | | Teams have asked for a way to make it easier to import Postman enviroments, so as to reduce the number of steps needs to import and then be able to run in Xplorer |
-| OpenAPI Import | :white_check_mark: |  |
-| Swagger Import | :white_check_mark: |  |
+| OpenAPI Import | :white_check_mark: | [Details](https://github.com/karatelabs/xplorer/wiki/OpenAPI) |
+| Swagger Import | :white_check_mark: | [Details](https://github.com/karatelabs/xplorer/wiki/OpenAPI) |
 | cURL Import | :white_check_mark: |  |
 | HAR Import  | :white_check_mark: |  |
 | Export cURL |  | You may want to share API call data to developers and for other tools |
@@ -66,7 +66,7 @@
 | ---------- | ----------- | ------- |
 | Local Install | :white_check_mark: | You install and run the application locally. No data needs to be saved in the cloud or outside your firewall. A local install is needed to be able to test APIs running on `localhost` or within your private network. |
 | Simple Install | :white_check_mark: | Karate Xplorer is packaged as a ZIP install to make it easy for adding to any machine and it is cross-platform (Windows, Mac, Linux). You don't need Visual Studio Code and business-users who are not comfortable with an IDE can easily use it |
-| Native Installer | | We are starting out with a ZIP install. Based on initial feedback, this is actually simpler for most teams, as you don't need admin rights. The downside is that you need to use the console or terminal in some cases. If you want an MSI file (Windows) or DMG (Mac) [open an issue](https://github.com/karatelabs/xplorer/issues) or [reach out directly](https://karatelabs.io/contact-us). |
+| Native Installer | :white_check_mark: | If you require a Linux version, let us know |
 | Update Mechanism | | Automatic detection, download of updates is planned in a future release (subscription only). |
 
 
