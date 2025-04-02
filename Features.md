@@ -44,7 +44,12 @@
 | Save Preferences | | Local preferences should be save-able and should persist across upgrades and re-installs of the application. A high priority requirement is to show "Recent Files" |
 | File Associations | | As a native desktop application, it should open compatible files directly when a user double-clicks on them |
 | Drag and Drop | | The user should be able to drag and drop files to open or import |
-| LLM integration | :white_check_mark: | The user can connect any LLM that supports the [MCP](https://modelcontextprotocol.io/introduction) and use natural language to work with all Xplorer capabilities |
+
+## AI / MCP
+| Capability | Implemented | Comment |
+| ---------- | ----------- | ------- |
+| MCP Server | :white_check_mark: | The user can connect any LLM that supports the [MCP](https://modelcontextprotocol.io/introduction) and use natural language to [work with all Xplorer capabilities](https://github.com/karatelabs/xplorer/wiki/MCP) |
+| MCP Host   | | We plan to embed the chat-box within Xplorer so you don't have to leave the app. We will also be able to deliver a UX relevant to the task at hand, and embed details about the JSON, HTTP request or render HTML reports where needed.
 
 ## Import / Export
 | Capability | Implemented | Comment |
@@ -65,7 +70,7 @@
 | Capability | Implemented | Comment |
 | ---------- | ----------- | ------- |
 | Local Install | :white_check_mark: | You install and run the application locally. No data needs to be saved in the cloud or outside your firewall. A local install is needed to be able to test APIs running on `localhost` or within your private network. |
-| Simple Install | :white_check_mark: | Karate Xplorer is packaged as a ZIP install to make it easy for adding to any machine and it is cross-platform (Windows, Mac, Linux). You don't need Visual Studio Code and business-users who are not comfortable with an IDE can easily use it |
+| Simple Install | :white_check_mark: | Cross-platform (Windows, Mac, Linux). Business-users who are not comfortable with an IDE can easily use it |
 | Native Installer | :white_check_mark: | If you require a Linux version, let us know |
 | Update Mechanism | | Automatic detection, download of updates is planned in a future release (subscription only). |
 
