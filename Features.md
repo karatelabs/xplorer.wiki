@@ -59,6 +59,7 @@
 | Postman Environments Import | | Teams have asked for a way to make it easier to import Postman enviroments, so as to reduce the number of steps needs to import and then be able to run in Xplorer |
 | OpenAPI Import | :white_check_mark: | [Details](https://github.com/karatelabs/xplorer/wiki/OpenAPI) |
 | Swagger Import | :white_check_mark: | [Details](https://github.com/karatelabs/xplorer/wiki/OpenAPI) |
+| OpenAPI / Swagger Impact Analysis | | |
 | cURL Import | :white_check_mark: |  |
 | HAR Import  | :white_check_mark: |  |
 | Export cURL |  | You may want to share API call data to developers and for other tools |
@@ -73,5 +74,9 @@
 | Simple Install | :white_check_mark: | Cross-platform (Windows, Mac, Linux). Business-users who are not comfortable with an IDE can easily use it |
 | Native Installer | :white_check_mark: | If you require a Linux version, let us know |
 | Update Mechanism | | Automatic detection, download of updates is planned in a future release (subscription only). |
+
+## Extend
+
+## Async
 
 
