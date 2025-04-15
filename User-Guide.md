@@ -46,9 +46,9 @@ And with a [built-in MCP server](https://github.com/karatelabs/xplorer/wiki/MCP)
 # Installing
 Download the latest installer file corresponding to your OS from the [Releases Page](https://github.com/karatelabs/xplorer/releases).
 
-| Windows      | Mac M1 - M4    | Mac Intel     | Linux         |
-| ------------ | -------------- | ------------- | ------------- |
-| win32-x86_64 | macosx-aarch64 | macosx-x86_64 | (contact us)  |
+| Windows | Mac M1 - M4     | Mac Intel      | Linux (Debian) |
+| ------- | --------------- | -------------- | -------------- |
+| *.msi   | aarch64 / *.dmg | x86_64 / *.dmg | *.deb          |
 
 If you face issues or if you want us to add support for your OS, please [raise open a ticket](https://github.com/karatelabs/xplorer/issues) or [contact us](https://www.karatelabs.io/contact-us).
 
