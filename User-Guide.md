@@ -50,7 +50,7 @@ Download the latest installer file corresponding to your OS from the [Releases P
 | ------- | --------------- | -------------- | -------------- |
 | *.msi   | aarch64 / *.dmg | x86_64 / *.dmg | *.deb          |
 
-If you face issues or if you want us to add support for your OS, please [raise open a ticket](https://github.com/karatelabs/xplorer/issues) or [contact us](https://www.karatelabs.io/contact-us).
+If you face issues or if you want us to add support for another OS, please [raise open a ticket](https://github.com/karatelabs/xplorer/issues) or [contact us](https://www.karatelabs.io/contact-us).
 
 # Demo Samples
 
