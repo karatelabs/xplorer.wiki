@@ -59,7 +59,7 @@
 | Postman Environments Import | | Teams have asked for a way to make it easier to import Postman enviroments, so as to reduce the number of steps needs to import and then be able to run in Xplorer |
 | OpenAPI Import | :white_check_mark: | [Details](https://github.com/karatelabs/xplorer/wiki/OpenAPI) |
 | Swagger Import | :white_check_mark: | [Details](https://github.com/karatelabs/xplorer/wiki/OpenAPI) |
-| OpenAPI / Swagger Impact Analysis | | |
+| OpenAPI / Swagger Impact Analysis | | Be able to compare two different specification files (or versions) and show the differences visually |
 | cURL Import | :white_check_mark: |  |
 | HAR Import  | :white_check_mark: |  |
 | Export cURL |  | You may want to share API call data to developers and for other tools |
@@ -75,8 +75,8 @@
 | Native Installer | :white_check_mark: | If you require a Linux version, let us know |
 | Update Mechanism | | Automatic detection, download of updates is planned in a future release (subscription only). |
 
-## Extend
-
-## Async
-
-
+## Advanced
+| Capability | Implemented | Comment |
+| ---------- | ----------- | ------- |
+| Extend via Java | | The JS scripting support already allows for logic-reuse, but teams would like to make calls to databases or even cloud services. This will be possible by adding Java libraries to the classpath when Xplorer starts |
+| Async Protocols | | Support websockets, webhooks, gRPC, Kafka. Users can optionally switch on these capabilities by adding Java JAR files to the classpath. Xplorer will include capabilities to listen for async messages (on separate threads if needed) and visually presenting the results. The user will be able to script message handling logic and specify JSON conversion rules if needed |
