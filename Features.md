@@ -19,6 +19,7 @@
 | Looping | | Simple looping over JSON arrays that have come from previous responses or scripting.
 | Advanced Scripting | | Utilities to read and write from files (e.g. CSV), needed for making data-driven API requests and saving results |
 | XML Support |  | Support for XML syntax coloring and XPath expressions for scripting and assertions. Some teams have expressed interest in using Xplorer for legacy SOAP and XML end points. If you need this expedited, [open an issue](https://github.com/karatelabs/xplorer/issues) or [reach out directly](https://karatelabs.io/contact-us). |
+| GraphQL Support | | Support for GraphQL query syntax coloring and schema exploring similar to OpenAPI support would be good to have |
 | Testing | | You will be able to write simple and complex assertions powered by Karate's powerful [`match`](https://github.com/karatelabs/karate#match) operator. While Karate Xplorer is focused on exploring and visualizing API flows, it is a great starting point to learn test-automation. You will be also able to export an Xplorer flow into a working Karate test |
 
 ## User Experience
