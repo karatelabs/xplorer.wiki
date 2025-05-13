@@ -26,6 +26,7 @@ And with a [built-in MCP server](https://github.com/karatelabs/xplorer/wiki/MCP)
 * Dynamically chain multiple calls
 * Switch between environments
 * Validate expected API behavior
+* Organize API flows in folders
 * Document API workflows
 * Save all data locally
 * Easily install and run locally
@@ -181,6 +182,16 @@ Switching then becomes a matter of using the drop-down in the top menu-bar.
 The [File > Save] menu gives you the option to save the sequence currently being edited to your local-drive.
 
 Karate Xplorer sequence files have to have the **`.kxp`** extension.
+
+# Folder View
+
+You can open a folder that acts as a local "workspace" by clicking on the `Folder View` button on the extreme left and then opening a folder from the file-system.
+
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/05c14bca-662f-4ff1-a03b-b57458032c8f">
+
+Once open, it is very easy for you to switch between different `*.kxp` files by expanding folders if needed and clicking on them.
+
+<img height="400" alt="image" src="https://github.com/user-attachments/assets/84354af2-1364-4d1d-92ec-71037a64044b" />
 
 # Import
 
