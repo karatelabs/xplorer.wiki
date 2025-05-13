@@ -13,7 +13,7 @@
 | JSON Support | :white_check_mark: | JSON support is built-in natively. You can create JSON variables directly or by extracting parts of the response |
 | Before / After Scripts | :white_check_mark: | You can run JavaScript expressions before and after each HTTP call. This is useful to save variables and data needed for subsequent calls. JavaScript is ideal for extracting data from JSON responses and manipulating requests. |
 | Team Collaboration | :white_check_mark: | Each sequence or API "flow" is saved to the file-system. You will be able to save the folder structure in Git or any backup system of your choice. The data is plain-text and Git can be used to collaborate and share API calling data with a wide, distributed team. While you may not have the best "diff" experience because of the JSON format, this is sufficient for team collaboration. |
-| Folder Structure | | Teams typically like to manage API flows under a tree structure that maps to the business-domain or API end-point / paths. Xplorer will support a local-first approach, where artifacts are on the local-file system, and a directory structure is the source of truth |
+| Folder Structure | :white_check_mark: | Teams typically like to manage API flows under a tree structure that maps to the business-domain or API end-point / paths. Xplorer will support a local-first approach, where artifacts are on the local-file system, and a directory structure is the source of truth |
 | Built in Auth | | The existing scripting support is more than capable, but support for common schemes such as OAuth and JWT would be good to have |
 | File Upload / Multipart | | Ability to reference local files or create data on-the-fly for upload use-cases |
 | Looping | | Simple looping over JSON arrays that have come from previous responses or scripting.
@@ -63,7 +63,7 @@
 | OpenAPI / Swagger Impact Analysis | | Be able to compare two different specification files (or versions) and show the differences visually |
 | cURL Import | :white_check_mark: |  |
 | HAR Import  | :white_check_mark: |  |
-| Export cURL |  | You may want to share API call data to developers and for other tools |
+| Export cURL | :white_check_mark: | You may want to share API call data to developers and for other tools |
 | Export Karate Test | :white_check_mark: | When you want to turn your sequences into formal test-automation that can run in parallel and in CI / CD, you have the option to export your Xplorer scripts into [Karate `*.feature` files](https://github.com/karatelabs/karate#script-structure). This is how you can scale from exploratory-testing to full-fledged test-automation. |
 | Export HTML | | You will be able to export a sequence execution as plain HTML. The entire runtime of the session including your custom documentation, requests and responses can be saved and shared with project stakeholders |
 | Record API Calls | | Xplorer will be able to launch a Chrome browser instance and listen to all HTTP traffic. This can be used (assisted by AI) to generate and refine API flows |
