@@ -212,6 +212,12 @@ Also see the detailed documentation for [OpenAPI and Swagger import](https://git
 
 You can use the `Export` tab to export the Xplorer sequence you are working on as a Karate test. This is a great way for business-users to hand off flows to the development team for formal test-automation in CI/CD. You can now get the capabilities of [HTML reports](https://github.com/karatelabs/karate#test-reports) and [performance testing](https://github.com/karatelabs/karate/tree/master/karate-gatling).
 
+## Export cURL
+
+Once a request has been made, you can use the options drop-down to copy the request as a cURL command. This is a convenient way to pass information to development teams or other tools.
+
+<img height="250" alt="image" src="https://github.com/user-attachments/assets/6eda0375-c0a3-4b72-9282-a8153c5df692">
+
 # Output HTML
 
 You can re-format the response JSON (or any variable in scope) using a simple HTML templating system built-in to Xplorer. This is useful especially when dealing with JSON arrays. In fact there is an action specifically focused on rendering a JSON array into an HTML table.
